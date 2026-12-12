@@ -27,7 +27,7 @@
     },
     {
       "title": "CAN Transmit: sending frames and DBC messages",
-      "url": "https://youtu.be/rb5IMjHeBsc",
+      "url": "https://youtu.be/PNG-gcWrzVA",
       "since": "1.2.1"
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "title": "Database Browser: viewing and editing DBC and SYM files",
-      "url": "https://youtu.be/VV5a0ukGWRY",
+      "url": "https://youtu.be/6JLiUsrhEzw",
       "since": "1.2.1"
     },
     {
@@ -54,6 +54,21 @@
       "title": "Node Logic: automating the bus with node graphs",
       "url": "https://youtu.be/ZuwtjDzSge0",
       "since": "1.2.1"
+    },
+    {
+      "title": "Secure CAN: AUTOSAR E2E and SecOC checking and sending",
+      "url": "https://youtu.be/gqYEzvwO1I8",
+      "since": "1.3.0"
+    },
+    {
+      "title": "Diagnostics (UDS): read DIDs and DTCs, unlock and flash an ECU",
+      "url": "https://youtu.be/EKKvV-GMfEU",
+      "since": "1.3.0"
+    },
+    {
+      "title": "Log Converter: ASC, TRC, BLF to CSV, MATLAB and MDF4",
+      "url": "https://youtu.be/4ZPBRVVxuZs",
+      "since": "1.3.0"
     }
   ]
 }
