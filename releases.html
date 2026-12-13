@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CanLover — Release History</title>
-  <meta name="description" content="Full release history for CanLover — professional CAN bus analysis tool." />
+  <meta name="description" content="CanLover release history and downloads: release notes for every version of the CAN bus analyzer for Windows and Linux, and how updates work." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://canlover.mcv-sw.com/releases.html" />
 
@@ -210,6 +210,16 @@
     .release-body p { margin: 0.4rem 0; }
     .release-body strong { color: var(--text); }
 
+    /* Static page content below the list (readable without JavaScript) */
+    .release-info { max-width: 860px; margin: 4rem auto 0; color: var(--subtext1); font-size: 0.95rem; line-height: 1.7; }
+    .release-info h2 { color: var(--text); font-size: 1.35rem; font-weight: 700; margin: 2.5rem 0 0.75rem; }
+    .release-info h2:first-child { margin-top: 0; }
+    .release-info h3 { color: var(--blue); font-size: 1rem; font-weight: 700; margin: 1.25rem 0 0.3rem; }
+    .release-info p { margin: 0.5rem 0; }
+    .release-info ul { padding-left: 1.25rem; margin: 0.4rem 0 0.75rem; }
+    .release-info li { margin-bottom: 0.3rem; }
+    .release-info strong { color: var(--text); }
+
     .releases-loading { text-align: center; padding: 3rem; color: var(--subtext0); font-size: 0.9rem; }
     .releases-error { text-align: center; padding: 2rem; color: var(--red); font-size: 0.88rem; }
 
@@ -256,7 +266,7 @@
       <div>
         <div class="page-header-label">Changelog</div>
         <h1>Release History</h1>
-        <p>All CanLover releases — every version goes through more than 240 automated tests.</p>
+        <p>All CanLover releases, with downloads and release notes. Every version goes through more than 650 automated tests.</p>
       </div>
       <div id="release-count" style="font-size:0.85rem;color:var(--subtext0);"></div>
     </div>
@@ -267,6 +277,36 @@
       <div class="releases-list" id="releases-list">
         <div class="releases-loading">Loading releases…</div>
       </div>
+
+      <section class="release-info" aria-labelledby="about-releases">
+        <h2 id="about-releases">About CanLover releases</h2>
+        <p>CanLover is a CAN bus analyzer and diagnostics tool for Windows and Linux. It works with PEAK, Vector, Kvaser, IXXAT and ZLG adapters, and it can replay recorded log files when no hardware is connected. Each release above lists what changed, with a download for each platform. The release marked <strong>Latest</strong> is the current stable version; versions marked <strong>Beta</strong> are previews of the next series.</p>
+
+        <h2>Release series</h2>
+        <h3>1.3 — diagnostics and security</h3>
+        <p>Adds AUTOSAR message protection (E2E and SecOC) for checking and sending protected frames, a UDS diagnostics tester with ECU flashing over ISO-TP, UDS decoding in the Raw Trace, a log converter between ASC, TRC and BLF with export to CSV, MATLAB and MDF4, a DTC text database read from ODX, and more J1939 diagnostic messages (DM6, DM22, DM24, DM27, DM28).</p>
+        <h3>1.2 — more hardware, sharper interface</h3>
+        <p>Added ZLG CAN and CAN FD adapters, made IXXAT a fully supported interface, and scaled the interface cleanly on high-resolution screens. It also steadied periodic transmission and replay. 1.2.2 shows the ECU's answer to J1939 clear and request commands, and adds values to the Signal Plot legend.</p>
+        <h3>1.0 — first public releases</h3>
+        <p>The first versions of CanLover: live trace, DBC and SYM decoding, signal plots, CAN transmit, recording and replay, J1939 decoding and freeze frames, tested with PEAK, Vector and Kvaser hardware.</p>
+
+        <h2>Downloads</h2>
+        <ul>
+          <li><strong>Windows installer</strong> (<code>.exe</code>) for Windows 10 and 11, 64-bit.</li>
+          <li><strong>Linux AppImage</strong> for 64-bit x86 Linux. Make the file executable and run it; nothing needs to be installed.</li>
+        </ul>
+        <p>The free core runs without a license: live trace, transmit, replay, recording and log conversion. Signal decoding, plots, J1939 and UDS diagnostics, Secure CAN and the other modules are licensed one by one; see <a href="/#licensing">licensing</a>.</p>
+
+        <h2>Staying up to date</h2>
+        <p>CanLover checks for a new stable release when it starts, and <strong>Help → Check for Updates</strong> checks at any time. When a new version is available it shows the release notes and offers to download and install it. Beta versions are never offered automatically. Your license file is kept between versions.</p>
+
+        <h2>Learn more</h2>
+        <ul>
+          <li><a href="documentation.html">User manual</a> — every window and setting, explained.</li>
+          <li><a href="/#tutorials">Tutorial videos</a> — short narrated tours of each window.</li>
+          <li><a href="community.html">Community</a> — questions, ideas and bug reports.</li>
+        </ul>
+      </section>
     </div>
   </div>
 
