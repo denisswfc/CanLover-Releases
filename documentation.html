@@ -24,6 +24,71 @@ margin: 0 0.8em 0.2em -1.6em;
 vertical-align: middle;
 }
 .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
 </style>
   <style type="text/css">:root {--base: #1e1e2e;--mantle: #181825;--crust: #11111b;--surface0: #313244;--surface1: #45475a;--surface2: #585b70;--overlay1: #7f849c;--text: #cdd6f4;--subtext1: #bac2de;--subtext0: #a6adc8;--blue: #89b4fa;--lavender: #b4befe;--sapphire: #74c7ec;--teal: #94e2d5;--green: #a6e3a1;--yellow: #f9e2af;--peach: #fab387;--red: #f38ba8;--mauve: #cba6f7;--sidebar-width: 270px;--nav-height: 56px;}*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }html { font-size: 16px; scroll-behavior: smooth; }body {background: var(--base);color: var(--text);font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;line-height: 1.7;padding-left: var(--sidebar-width);padding-top: var(--nav-height);}nav#TOC {position: fixed;top: var(--nav-height); left: 0;width: var(--sidebar-width);height: calc(100vh - var(--nav-height));overflow-y: auto;background: var(--mantle);border-right: 1px solid var(--surface1);padding: 1.5rem 1rem 2rem;scrollbar-width: thin;scrollbar-color: var(--surface1) transparent;}nav#TOC::before {content: "Contents";display: block;color: var(--blue);font-size: 0.7rem;font-weight: 700;text-transform: uppercase;letter-spacing: 0.12em;padding-bottom: 0.6rem;margin-bottom: 0.6rem;border-bottom: 1px solid var(--surface1);}nav#TOC ul { list-style: none; padding-left: 0.75rem; }nav#TOC > ul { padding-left: 0; }nav#TOC li { margin: 0.15rem 0; }nav#TOC a {color: var(--subtext1);text-decoration: none;font-size: 0.82rem;display: block;padding: 0.22rem 0.5rem;border-radius: 4px;transition: color 0.12s, background 0.12s;}nav#TOC a:hover { color: var(--blue); background: var(--surface0); }body > *:not(nav#TOC):not(.nav) {max-width: 860px;padding: 2.5rem 3rem;}header#title-block-header {border-bottom: 2px solid var(--surface1);padding-bottom: 1.5rem;margin-bottom: 2rem;}header#title-block-header h1.title {font-size: 2.4rem;color: var(--blue);border: none;margin: 0;}h1 {color: var(--blue);font-size: 1.9rem;margin: 2.5rem 0 1rem;padding-bottom: 0.4rem;border-bottom: 2px solid var(--surface1);}h2 {color: var(--lavender);font-size: 1.35rem;margin: 1.8rem 0 0.6rem;}h3 {color: var(--sapphire);font-size: 1.1rem;margin: 1.4rem 0 0.4rem;}h4 {color: var(--teal);font-size: 1rem;margin: 1rem 0 0.3rem;}p { margin: 0.75rem 0; }ul, ol { margin: 0.75rem 0; padding-left: 1.6rem; }li { margin: 0.3rem 0; }strong { color: var(--peach); font-weight: 600; }em { color: var(--mauve); }a { color: var(--blue); text-decoration: none; }a:hover { text-decoration: underline; }hr {border: none;border-top: 1px solid var(--surface1);margin: 2rem 0;}code {background: var(--surface0);color: var(--green);padding: 0.12em 0.4em;border-radius: 4px;font-size: 0.88em;font-family: 'Consolas', 'Cascadia Code', monospace;}pre {background: var(--mantle);border: 1px solid var(--surface1);border-radius: 6px;padding: 1rem 1.2rem;overflow-x: auto;margin: 1rem 0;}pre code { background: none; padding: 0; color: var(--text); font-size: 0.88rem; }table {border-collapse: collapse;width: 100%;margin: 1rem 0;font-size: 0.9rem;}th {background: var(--surface0);color: var(--blue);padding: 0.55rem 0.9rem;text-align: left;border-bottom: 2px solid var(--surface1);font-weight: 600;}td {padding: 0.5rem 0.9rem;border-bottom: 1px solid var(--surface0);}tr:hover td { background: var(--surface0); }blockquote {border-left: 3px solid var(--blue);margin: 1rem 0;padding: 0.6rem 1rem;background: var(--mantle);color: var(--subtext1);border-radius: 0 4px 4px 0;}blockquote p { margin: 0.3rem 0; }.nav {position: fixed;top: 0; left: 0; right: 0;height: var(--nav-height);z-index: 200;background: rgba(24, 24, 37, 0.9);backdrop-filter: blur(16px);-webkit-backdrop-filter: blur(16px);border-bottom: 1px solid var(--surface0);}.container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }.nav-inner {display: flex; align-items: center; justify-content: space-between;height: var(--nav-height);}.nav-logo {display: flex; align-items: center; gap: 0.55rem;font-size: 1.1rem; font-weight: 700; color: var(--text); text-decoration: none;}.nav-logo:hover { color: var(--text); text-decoration: none; }.nav-logo-icon {width: 30px; height: 30px; border-radius: 8px;display: flex; align-items: center; justify-content: center;flex-shrink: 0; overflow: hidden;}.nav-logo-icon img { width: 30px; height: 30px; object-fit: contain; }.nav-actions { display: flex; align-items: center; gap: 0.6rem; }.btn {display: inline-flex; align-items: center; gap: 0.4rem;padding: 0.45rem 0.9rem; border-radius: 8px;font-size: 0.82rem; font-weight: 600; text-decoration: none;border: none; white-space: nowrap;transition: background 0.2s, color 0.2s, border-color 0.2s;}.btn-primary { background: var(--blue); color: var(--mantle); }.btn-primary:hover { background: var(--lavender); color: var(--mantle); text-decoration: none; }.btn-outline { background: transparent; color: var(--blue); border: 1.5px solid var(--blue); }.btn-outline:hover { background: rgba(137,180,250,0.1); color: var(--lavender); border-color: var(--lavender); text-decoration: none; }@media (max-width: 768px) {:root { --sidebar-width: 0px; }nav#TOC { display: none; }body > *:not(nav#TOC):not(.nav) { padding: 1.5rem 1.2rem; }}</style>
   <meta name="description" content="User manual for CanLover, the free CAN bus analyzer for Windows and Linux: adapter setup, raw trace, DBC/SYM decoding, signal plots, J1939 and CAN transmit." />
@@ -65,7 +130,7 @@ vertical-align: middle;
 <ul>
 <li><a href="#main-features" id="toc-main-features">Main
 Features</a></li>
-<li><a href="#new-in-this-release-beta" id="toc-new-in-this-release-beta">New in this release (Beta)</a></li>
+<li><a href="#new-in-1.3.0" id="toc-new-in-1.3.0">New in 1.3.0</a></li>
 <li><a href="#supported-platforms" id="toc-supported-platforms">Supported Platforms</a></li>
 <li><a href="#application-layout" id="toc-application-layout">Application Layout</a></li>
 <li><a href="#licensing" id="toc-licensing">Licensing</a></li>
@@ -91,9 +156,12 @@ Recording</a></li>
 </ul></li>
 <li><a href="#signal-table" id="toc-signal-table">Signal Table</a>
 <ul>
-<li><a href="#layout" id="toc-layout">Layout</a></li>
+<li><a href="#picking-signals" id="toc-picking-signals">Picking
+signals</a></li>
+<li><a href="#columns-2" id="toc-columns-2">Columns</a></li>
 <li><a href="#controls-1" id="toc-controls-1">Controls</a></li>
-<li><a href="#highlights" id="toc-highlights">Highlights</a></li>
+<li><a href="#derived-signals" id="toc-derived-signals">Derived
+signals</a></li>
 <li><a href="#usage-tips" id="toc-usage-tips">Usage Tips</a></li>
 </ul></li>
 <li><a href="#signal-plot" id="toc-signal-plot">Signal Plot</a>
@@ -101,7 +169,9 @@ Recording</a></li>
 <li><a href="#signal-browser" id="toc-signal-browser">Signal
 Browser</a></li>
 <li><a href="#adding-signals-to-a-plot" id="toc-adding-signals-to-a-plot">Adding Signals to a Plot</a></li>
-<li><a href="#layout-1" id="toc-layout-1">Layout</a></li>
+<li><a href="#layout" id="toc-layout">Layout</a></li>
+<li><a href="#legend-values" id="toc-legend-values">Legend
+values</a></li>
 <li><a href="#stacked-vs.-shared-axis-mode" id="toc-stacked-vs.-shared-axis-mode">Stacked vs. Shared Axis
 Mode</a></li>
 <li><a href="#zoom-and-navigation" id="toc-zoom-and-navigation">Zoom and
@@ -109,27 +179,21 @@ Navigation</a></li>
 <li><a href="#markers" id="toc-markers">Markers</a></li>
 <li><a href="#controls-2" id="toc-controls-2">Controls</a></li>
 </ul></li>
-<li><a href="#dtc-panel" id="toc-dtc-panel">DTC Panel</a>
-<ul>
-<li><a href="#layout-2" id="toc-layout-2">Layout</a></li>
-<li><a href="#deduplication" id="toc-deduplication">Deduplication</a></li>
-<li><a href="#usage-tips-1" id="toc-usage-tips-1">Usage Tips</a></li>
-</ul></li>
 <li><a href="#freeze-frame" id="toc-freeze-frame">Freeze Frame</a>
 <ul>
 <li><a href="#how-it-works" id="toc-how-it-works">How it works</a></li>
 <li><a href="#sources" id="toc-sources">Sources</a></li>
-<li><a href="#layout-3" id="toc-layout-3">Layout</a></li>
+<li><a href="#layout-1" id="toc-layout-1">Layout</a></li>
 <li><a href="#configuration" id="toc-configuration">Configuration</a></li>
 <li><a href="#saving-a-curated-snapshot-.cff" id="toc-saving-a-curated-snapshot-.cff">Saving a curated snapshot
 (.cff)</a></li>
-<li><a href="#usage-tips-2" id="toc-usage-tips-2">Usage Tips</a></li>
+<li><a href="#usage-tips-1" id="toc-usage-tips-1">Usage Tips</a></li>
 </ul></li>
 <li><a href="#j1939-network" id="toc-j1939-network">J1939 Network</a>
 <ul>
 <li><a href="#tabs" id="toc-tabs">Tabs</a></li>
 <li><a href="#multi-packet-transport" id="toc-multi-packet-transport">Multi-packet transport</a></li>
-<li><a href="#usage-tips-3" id="toc-usage-tips-3">Usage Tips</a></li>
+<li><a href="#usage-tips-2" id="toc-usage-tips-2">Usage Tips</a></li>
 </ul></li>
 <li><a href="#database-browser" id="toc-database-browser">Database
 Browser</a>
@@ -156,7 +220,7 @@ Entries</a></li>
 </ul></li>
 <li><a href="#can-statistics" id="toc-can-statistics">CAN Statistics</a>
 <ul>
-<li><a href="#layout-4" id="toc-layout-4">Layout</a></li>
+<li><a href="#layout-2" id="toc-layout-2">Layout</a></li>
 <li><a href="#bus-status" id="toc-bus-status">Bus Status</a></li>
 <li><a href="#bus-load" id="toc-bus-load">Bus Load</a></li>
 <li><a href="#traffic" id="toc-traffic">Traffic</a></li>
@@ -197,7 +261,50 @@ Graph</a></li>
 Model</a></li>
 <li><a href="#saving-and-loading-1" id="toc-saving-and-loading-1">Saving
 and Loading</a></li>
-<li><a href="#usage-tips-4" id="toc-usage-tips-4">Usage Tips</a></li>
+<li><a href="#usage-tips-3" id="toc-usage-tips-3">Usage Tips</a></li>
+</ul></li>
+<li><a href="#secure-can" id="toc-secure-can">Secure CAN</a>
+<ul>
+<li><a href="#concepts-1" id="toc-concepts-1">Concepts</a></li>
+<li><a href="#profiles" id="toc-profiles">Profiles</a></li>
+<li><a href="#bindings" id="toc-bindings">Bindings</a></li>
+<li><a href="#keys" id="toc-keys">Keys</a></li>
+<li><a href="#sending-protected-frames" id="toc-sending-protected-frames">Sending protected frames</a></li>
+<li><a href="#checking-received-frames" id="toc-checking-received-frames">Checking received frames</a></li>
+</ul></li>
+<li><a href="#diagnostics-uds" id="toc-diagnostics-uds">Diagnostics
+(UDS)</a>
+<ul>
+<li><a href="#tester-ecu-addressing" id="toc-tester-ecu-addressing">Tester / ECU addressing</a></li>
+<li><a href="#steps" id="toc-steps">Steps</a></li>
+<li><a href="#security-unlock-key-sources" id="toc-security-unlock-key-sources">Security unlock: key
+sources</a></li>
+<li><a href="#flashing-download-step" id="toc-flashing-download-step">Flashing (Download step)</a></li>
+<li><a href="#authentication-0x29" id="toc-authentication-0x29">Authentication (0x29)</a></li>
+<li><a href="#saving-and-opening" id="toc-saving-and-opening">Saving and
+opening</a></li>
+</ul></li>
+<li><a href="#log-converter" id="toc-log-converter">Log Converter</a>
+<ul>
+<li><a href="#source-logs" id="toc-source-logs">Source logs</a></li>
+<li><a href="#output" id="toc-output">Output</a></li>
+<li><a href="#channels-and-time-range" id="toc-channels-and-time-range">Channels and time range</a></li>
+<li><a href="#databases-signal-formats" id="toc-databases-signal-formats">Databases (signal formats)</a></li>
+<li><a href="#signals" id="toc-signals">Signals</a></li>
+<li><a href="#csv-options" id="toc-csv-options">CSV options</a></li>
+<li><a href="#running" id="toc-running">Running</a></li>
+<li><a href="#limits" id="toc-limits">Limits</a></li>
+</ul></li>
+<li><a href="#dtc-database" id="toc-dtc-database">DTC Database</a>
+<ul>
+<li><a href="#toolbar-1" id="toc-toolbar-1">Toolbar</a></li>
+<li><a href="#editing" id="toc-editing">Editing</a></li>
+<li><a href="#import-spns-from-an-ecu-dm24" id="toc-import-spns-from-an-ecu-dm24">Import SPNs from an ECU
+(DM24)</a></li>
+<li><a href="#workspaces-1" id="toc-workspaces-1">Workspaces</a></li>
+<li><a href="#j1939-codes-in-odx" id="toc-j1939-codes-in-odx">J1939
+codes in ODX</a></li>
+<li><a href="#coming-from-candelastudio" id="toc-coming-from-candelastudio">Coming from CANdelaStudio</a></li>
 </ul></li>
 </ul>
 </nav>
@@ -211,69 +318,68 @@ and bus health.</p>
 <h2 id="main-features">Main Features</h2>
 <ul>
 <li><strong>Multi-channel live capture</strong> from PEAK, Vector,
-Kvaser, IXXAT, and ZLG hardware adapters</li>
-<li><strong>Signal decoding</strong> via DBC and SYM database files</li>
-<li><strong>J1939 support</strong> — PGN/SPN decoding, address claims,
-DM1/DM2 DTCs, and multi-packet transport</li>
+Kvaser, IXXAT, and ZLG hardware adapters (SocketCAN on Linux), with
+channels from several adapters combined in one session</li>
+<li><strong>Signal decoding</strong> via DBC and SYM database files,
+plus <strong>derived signals</strong> calculated from other signals</li>
 <li><strong>Replay</strong> of ASC, TRC, and BLF log files with timeline
 scrubbing and variable speed</li>
 <li><strong>Signal plotting</strong> with configurable multi-panel
 layouts and drag-and-drop assignment</li>
+<li><strong>J1939 diagnostics</strong> — ECU inventory from address
+claims; active, previously active, pending and permanent DTCs with lamp
+status; clearing all DTCs or a single one; BAM and RTS/CTS multi-packet
+transport</li>
+<li><strong>Freeze Frame</strong> — captures the signals before and
+after a fault, live or from a log, and saves shareable <code>.cff</code>
+snapshots</li>
+<li><strong>DTC Database</strong> — your own texts for J1939 and UDS
+trouble codes, stored as ODX</li>
+<li><strong>UDS diagnostics</strong> — read and write DIDs, read and
+clear DTCs, security access, authentication and ECU flashing over
+ISO-TP, as reusable sequences</li>
+<li><strong>Secure CAN</strong> — AUTOSAR E2E and SecOC: send protected
+frames and check received ones, with profiles from ARXML</li>
 <li><strong>Node Logic</strong> — visual scripting engine: wire event,
 logic, data, and action nodes to automate CAN behaviour without writing
 code</li>
 <li><strong>CAN transmit</strong> with periodic scheduling and animated
 signal waveforms (ramp, sine)</li>
+<li><strong>Log Converter</strong> — ASC, TRC and BLF to each other, or
+decoded signals to CSV, MATLAB <code>.mat</code> and ASAM MDF4</li>
 <li><strong>Bus statistics</strong> — real-time load, error counters,
 and traffic breakdown per channel</li>
-<li><strong>Database browser</strong> — visual bit-layout inspector for
-DBC and SYM files</li>
+<li><strong>Database browser and editor</strong> — visual bit-layout
+inspector for DBC and SYM files</li>
 <li><strong>Session recording</strong> exportable to ASC, TRC, or
 BLF</li>
 </ul>
-<h2 id="new-in-this-release-beta">New in this release (Beta)</h2>
-<blockquote>
-<p><strong>🧪 Beta</strong> — the highlights below are the newest
-additions. They are functional but still settling; details may change
-based on feedback.</p>
-</blockquote>
+<h2 id="new-in-1.3.0">New in 1.3.0</h2>
 <ul>
-<li><strong>ZLG adapter support</strong> — CanLover now works with ZLG
-CAN and CAN-FD adapters (USBCANFD-100U / 200U / 400U / 800U and the
-USBCAN family), alongside PEAK, Vector, Kvaser and IXXAT. Several ZLG
-adapters can be connected at once, each shown as its own device. The
-required driver files ship with CanLover. See <a href="#bus-configuration">Bus Configuration</a>.</li>
-<li><strong>Combine any adapters in one session</strong> — activate
-channels from several interfaces at once (e.g. PEAK <em>and</em>
-Vector); every window shows all channels with a session-global index so
-the merged trace, plot and log stay readable. See <a href="#bus-configuration">Bus Configuration</a>.</li>
-<li><strong>Clearer device list</strong> — each adapter in Bus
-Configuration is now labelled with its maker
-(e.g. <strong>[Vector]</strong>, <strong>[ZLG]</strong>,
-<strong>[PEAK]</strong>), and a multi-channel device is named after the
-device itself rather than its first channel.</li>
-<li><strong>Looks right on high-resolution screens</strong> — on
-high-DPI displays (2K / 4K laptops, 150–200% Windows scaling) the whole
-interface scales up cleanly instead of appearing tiny; text, buttons and
-spacing grow together.</li>
-<li><strong>Units and special characters display correctly</strong> —
-signal units and text from DBC / SYM databases that use characters like
-<strong>°C</strong>, <strong>º</strong> or <strong>µ</strong> now render
-properly everywhere, and CanLover ships with much broader character
-coverage.</li>
-<li><strong>Unified J1939 diagnostics</strong> — one
-<strong>J1939</strong> window for the ECU inventory, active DTCs (DM1)
-and previously-active DTCs (DM2), with full lamp indicators, BAM
-<strong>and</strong> RTS/CTS multi-packet reassembly, and the ability to
-request DM2 or clear faults from the bus. See <a href="#j1939-network">J1939 Network</a>.</li>
-<li><strong>Software Freeze Frame</strong> — CanLover captures the
-signals around a fault itself (before <em>and</em> after), even for ECUs
-that never send a DM25, live or from a log, and can save a curated
-snapshot to a shareable <code>.cff</code> file. See <a href="#freeze-frame">Freeze Frame</a>.</li>
-<li><strong>Node Logic additions</strong> — send multi-frame J1939
-messages, a <strong>Delay</strong> node for timing, and graphs that keep
-running when the window is closed. See <a href="#node-logic">Node
-Logic</a>.</li>
+<li><strong>Secure CAN</strong> — AUTOSAR E2E (profiles P01, P02, P04,
+P05, P11, P22) and SecOC (CMAC-AES-128, HMAC-SHA-256). Load your OEM’s
+ARXML, keep keys in an encrypted key store, protect the frames you send
+(with optional fault injection) and see OK / FAIL for every received
+frame in Raw Trace. See <a href="#secure-can">Secure CAN</a>.</li>
+<li><strong>Diagnostics (UDS)</strong> — a sequence-based UDS tester
+over ISO-TP: sessions, security access, authentication, DIDs, DTCs,
+routines and flashing from <code>.hex</code>, <code>.s19</code> or
+<code>.bin</code> files. See <a href="#diagnostics-uds">Diagnostics
+(UDS)</a>.</li>
+<li><strong>UDS in Raw Trace</strong> — frames on the diagnostic
+connection are labelled with their ISO-TP frame type, and each complete
+UDS message is decoded. See <a href="#raw-trace">Raw Trace</a>.</li>
+<li><strong>Log Converter</strong> — convert recordings between ASC, TRC
+and BLF, or export decoded signals to CSV, MATLAB and MDF4. See <a href="#log-converter">Log Converter</a>.</li>
+<li><strong>DTC Database</strong> — texts for J1939 and UDS trouble
+codes, read from and saved to ODX, shown wherever a DTC appears. See <a href="#dtc-database">DTC Database</a>.</li>
+<li><strong>More J1939 diagnostics</strong> — pending (DM6, DM27) and
+permanent (DM28) DTCs, clearing a single DTC (DM22), and importing an
+ECU’s supported SPNs (DM24). See <a href="#j1939-network">J1939
+Network</a>.</li>
+<li><strong>Derived signals in the Signal Plot</strong> — plot a
+calculated signal like any other. See <a href="#signal-plot">Signal
+Plot</a>.</li>
 </ul>
 <h2 id="supported-platforms">Supported Platforms</h2>
 <table>
@@ -324,14 +430,12 @@ transmitted over HTTPS and requires an active internet connection.</p>
 Open it with the <strong>Configure…</strong> button in the main toolbar.
 It covers device discovery, channel setup, database attachment, and
 session management.</p>
-<blockquote>
-<p><strong>🧪 Beta</strong> — you can activate channels from
-<strong>several backends at once</strong> (e.g. a PEAK <em>and</em> a
-Vector device, or a Vector and a ZLG device) in a single session. Each
-channel is assigned a session-global index shown throughout the app, so
-a merged multi-backend trace, plot, and log stay readable, and channel 0
-on one device never collides with channel 0 on another.</p>
-</blockquote>
+<p>You can activate channels from <strong>several backends at
+once</strong> (e.g. a PEAK <em>and</em> a Vector device, or a Vector and
+a ZLG device) in a single session. Each channel is assigned a
+session-global index shown throughout the app, so a merged multi-backend
+trace, plot, and log stay readable, and channel 0 on one device never
+collides with channel 0 on another.</p>
 <h2 id="discovering-devices">Discovering Devices</h2>
 <p>Click <strong>Refresh Devices</strong> to enumerate all connected CAN
 adapters. Detected hardware is displayed in a collapsible list grouped
@@ -524,6 +628,10 @@ were received or transmitted, up to an internal buffer of approximately
 16 000 entries.</p>
 <h3 id="columns">Columns</h3>
 <table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
 <thead>
 <tr>
 <th>Column</th>
@@ -541,8 +649,8 @@ were received or transmitted, up to an internal buffer of approximately
 (transmitted)</td>
 </tr>
 <tr>
-<td>Channel</td>
-<td>Hardware channel index</td>
+<td>Ch</td>
+<td>Channel index</td>
 </tr>
 <tr>
 <td>ID</td>
@@ -558,7 +666,13 @@ were received or transmitted, up to an internal buffer of approximately
 </tr>
 <tr>
 <td>Type</td>
-<td>Decoded message name if a database is loaded, otherwise blank</td>
+<td>Decoded message name if a database is loaded, the ISO-TP frame type
+on the diagnostic connection (see below), otherwise blank</td>
+</tr>
+<tr>
+<td>Sec</td>
+<td>Secure CAN result, <strong>OK</strong> or <strong>FAIL</strong> (see
+below). Shown only when Secure CAN has bindings</td>
 </tr>
 </tbody>
 </table>
@@ -596,7 +710,8 @@ cannot be sorted.</p>
 </tr>
 <tr>
 <td><strong>Filter</strong></td>
-<td>Text box — filter rows by message type name or CAN ID</td>
+<td>Text box — filter rows by message type name, decoded UDS message or
+CAN ID</td>
 </tr>
 <tr>
 <td><strong>Auto-scroll</strong></td>
@@ -606,12 +721,40 @@ cannot be sorted.</p>
 </table>
 <p>Hovering over a frame row shows a tooltip with the decoded signal
 values for that frame, if a database is loaded.</p>
+<h3 id="uds-iso-tp-decoding">UDS / ISO-TP decoding</h3>
+<p>Frames on the connection set in the <strong>Diagnostics
+(UDS)</strong> window (channel, request and response IDs, addressing;
+0x7E0 / 0x7E8 on channel 0 by default) are decoded:</p>
+<ul>
+<li>the <strong>Type</strong> column labels each frame:
+<code>SF 3</code> (single frame, 3 bytes), <code>FF 20</code> (first
+frame of a 20-byte message), <code>CF 1</code> (consecutive frame,
+sequence number 1), <code>FC CTS bs=0 st=1ms</code> (flow control);</li>
+<li>the last frame of each message also shows the whole UDS message,
+decoded: the service, DIDs and their value, DTCs, routine, download
+address and size, or the NRC name of a negative response, for example
+<code>ReadDataByIdentifier+ F190 = &quot;WCL0UDS0DEMO00042&quot;</code>.</li>
+</ul>
+<p>Type part of a service name in <strong>Filter</strong>
+(e.g. <code>ReadData</code>) to keep only the frames that complete those
+messages. A message whose frames were lost (or arrived while paused) is
+not shown.</p>
+<h3 id="secure-can-results">Secure CAN results</h3>
+<p>When the <strong>Secure CAN</strong> window has bindings, the
+<strong>Sec</strong> column shows whether each protected frame passed
+its E2E / SecOC check: <strong>OK</strong> or <strong>FAIL</strong>.
+Hover a cell for the reason. Tick <strong>Only failed</strong> to keep
+just the failing frames. See <a href="#secure-can">Secure CAN</a>.</p>
 <h2 id="unique-mode">Unique Mode</h2>
 <p>Unique mode consolidates the stream into one row per CAN ID, showing
 only the most recent data for each message. This gives an at-a-glance
 view of all active messages on the bus.</p>
 <h3 id="columns-1">Columns</h3>
 <table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
 <thead>
 <tr>
 <th>Column</th>
@@ -620,7 +763,7 @@ view of all active messages on the bus.</p>
 </thead>
 <tbody>
 <tr>
-<td>Time</td>
+<td>Last</td>
 <td>Timestamp of the most recently received frame</td>
 </tr>
 <tr>
@@ -632,28 +775,33 @@ view of all active messages on the bus.</p>
 <td>Channel</td>
 </tr>
 <tr>
-<td>ID</td>
-<td>CAN identifier</td>
+<td>ID / Signal</td>
+<td>CAN identifier; signal name on an expanded signal row</td>
 </tr>
 <tr>
 <td>DLC</td>
 <td>Data length</td>
 </tr>
 <tr>
-<td>Data</td>
-<td>Most recent data bytes</td>
+<td>Data / Value</td>
+<td>Most recent data bytes; physical value on a signal row</td>
 </tr>
 <tr>
 <td>Count</td>
 <td>Total number of frames received for this ID</td>
 </tr>
 <tr>
-<td>Cycle</td>
-<td>Last observed cycle time in milliseconds</td>
+<td>Cycle (ms)</td>
+<td>Average cycle time. Hover for the minimum and maximum</td>
 </tr>
 <tr>
-<td>Min / Max</td>
-<td>Minimum and maximum observed cycle times</td>
+<td>Sec</td>
+<td>Latest Secure CAN result, with failed / checked counts. Shown only
+when Secure CAN has bindings</td>
+</tr>
+<tr>
+<td>Type / Unit</td>
+<td>Decoded message name; unit on a signal row</td>
 </tr>
 </tbody>
 </table>
@@ -661,25 +809,34 @@ view of all active messages on the bus.</p>
 amber, making it easy to spot active messages.</p>
 <h3 id="sorting-1">Sorting</h3>
 <p>Click any column header to sort by that column (ascending →
-descending → none). The <strong>Data / Value</strong> and
-<strong>Unit</strong> columns cannot be sorted.</p>
+descending → none). The <strong>Data / Value</strong> and <strong>Type /
+Unit</strong> columns cannot be sorted.</p>
 <h3 id="signal-expansion">Signal Expansion</h3>
 <p>If a database is loaded, each row in Unique mode can be expanded
 (click the arrow) to reveal the decoded signals for that message.
 Multiplexed messages show a sub-level for each active multiplexer
 value.</p>
 <h1 id="signal-table">Signal Table</h1>
-<p>The Signal Table window provides a real-time tabular view of every
-decoded signal value across all loaded databases. It requires at least
-one DBC or SYM file to be attached to an active channel.</p>
+<p>The Signal Table shows the live values of the signals you pick, side
+by side, from any message and any loaded database. You can also add
+<strong>derived signals</strong>: values calculated from other
+signals.</p>
 <blockquote>
-<p><strong>License required:</strong> DBC/SYM signal decoding requires
-the <em>DBC Decoder</em> feature in the license.</p>
+<p><strong>License required:</strong> the Signal Table requires the
+<em>DBC Decoder</em> feature. Defining derived signals requires the
+<em>Derived Signals</em> feature.</p>
 </blockquote>
-<h2 id="layout">Layout</h2>
-<p>Each row represents a single signal. Signals are grouped by their
-parent message name.</p>
+<h2 id="picking-signals">Picking signals</h2>
+<p>The table starts empty. Click <strong>Find signals…</strong> to list
+every signal the loaded databases can decode. Search by signal or
+message name and tick the signals you want; they are added to the table.
+Searching for a message name lists all of its signals.</p>
+<h2 id="columns-2">Columns</h2>
 <table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
 <thead>
 <tr>
 <th>Column</th>
@@ -688,8 +845,13 @@ parent message name.</p>
 </thead>
 <tbody>
 <tr>
+<td>x</td>
+<td>Removes the signal from the table</td>
+</tr>
+<tr>
 <td>Message</td>
-<td>Name of the CAN message that contains this signal</td>
+<td>The message that carries the signal (<strong>Computed</strong> for a
+derived signal)</td>
 </tr>
 <tr>
 <td>Signal</td>
@@ -697,7 +859,8 @@ parent message name.</p>
 </tr>
 <tr>
 <td>Value</td>
-<td>Current physical value (scaled and offset-applied)</td>
+<td>Current physical value (scaled and offset applied); <code>-</code>
+until the first frame</td>
 </tr>
 <tr>
 <td>Unit</td>
@@ -705,14 +868,13 @@ parent message name.</p>
 <code>°C</code>, <code>bar</code>)</td>
 </tr>
 <tr>
-<td>Source</td>
-<td>Origin of the decoding rule — <code>DBC</code>, <code>SYM</code>, or
-<code>J1939</code></td>
+<td>Dir</td>
+<td><strong>RX</strong> (received), <strong>TX</strong> (sent by
+CanLover) or <strong>Calc</strong> (derived)</td>
 </tr>
 </tbody>
 </table>
-<p>The total number of decoded signals is shown in the top-right corner
-of the window.</p>
+<p>Click a column header to sort; click again to reverse the order.</p>
 <h2 id="controls-1">Controls</h2>
 <table>
 <colgroup>
@@ -727,34 +889,60 @@ of the window.</p>
 </thead>
 <tbody>
 <tr>
-<td><strong>Filter</strong></td>
-<td>Type any text to filter rows by message or signal name</td>
+<td><strong>Find signals…</strong></td>
+<td>Add signals to the table</td>
+</tr>
+<tr>
+<td><strong>Derived Signals…</strong></td>
+<td>Create, edit and delete derived signals</td>
 </tr>
 <tr>
 <td><strong>Freeze</strong></td>
-<td>Pause value updates while keeping the current values visible</td>
+<td>Hold the current values; untick to follow the bus again</td>
 </tr>
 <tr>
-<td><strong>Clear</strong></td>
-<td>Remove all rows; they repopulate as new frames arrive</td>
+<td><strong>Filter shown</strong></td>
+<td>Show only rows whose message or signal matches. Nothing is
+removed</td>
 </tr>
 </tbody>
 </table>
-<h2 id="highlights">Highlights</h2>
-<p>Rows whose value changed within the last 500 ms are highlighted in
-green. This makes it easy to see which signals are currently active and
-changing, especially on a busy bus.</p>
+<p>The number of rows shown is displayed next to the filter.</p>
+<h2 id="derived-signals">Derived signals</h2>
+<p>A derived signal is calculated from other signals, for example
+electrical power from a voltage and a current. In <strong>Derived
+Signals…</strong> click <strong>+ New</strong> and enter:</p>
+<ul>
+<li><strong>Name</strong> and <strong>Unit</strong>;</li>
+<li><strong>Expression</strong>, using signal names,
+e.g. <code>Voltage * Current / 1000</code>. Operators:
+<code>+ - * / % ^</code>, comparisons
+(<code>&lt; &lt;= &gt; &gt;= == !=</code>), <code>&amp;&amp;</code>,
+<code>||</code>, <code>!</code>. Functions: <code>abs</code>,
+<code>sqrt</code>, <code>min</code>, <code>max</code>,
+<code>clamp</code>, <code>pow</code>. Put a name that contains spaces or
+other symbols in backticks: <code>`Battery Voltage`</code>. An
+expression can also use other derived signals;</li>
+<li><strong>Over time</strong> (optional): <strong>integrate</strong>,
+<strong>derivative</strong>, <strong>min hold</strong>, <strong>max
+hold</strong> or <strong>moving avg</strong> (with a window size in
+samples), applied to the expression’s value.</li>
+</ul>
+<p>Under <strong>Referenced signals</strong>, CanLover lists every
+signal the expression uses with the message it comes from. If a name
+exists in several messages, pick the right one.</p>
+<p>After <strong>Save</strong>, the derived signal appears in the table
+as a <strong>Calc</strong> row and updates live like any other signal.
+It can also be plotted in the <strong>Signal Plot</strong>. The
+<strong>x</strong> on a derived row only hides it from the table; the
+definition is kept, and <strong>Find signals…</strong> adds it back.</p>
+<p>Derived signals are saved with the workspace.</p>
 <h2 id="usage-tips">Usage Tips</h2>
 <ul>
-<li>Use the filter box with a message name to focus on the signals of a
-specific ECU.</li>
-<li>Combine with the <strong>Signal Plot</strong> window to quickly
-identify which signals are worth plotting: find the signal of interest
-here, then drag it from the plot window’s signal browser onto a canvas
-cell.</li>
-<li>In replay mode, the table reflects the signal values at the current
-playback position. Scrubbing the timeline updates all rows
-accordingly.</li>
+<li>In replay mode the table shows the values at the current playback
+position.</li>
+<li>Find the signal here, then drag it from the Signal Plot’s signal
+browser onto a plot to see it over time.</li>
 </ul>
 <h1 id="signal-plot">Signal Plot</h1>
 <p>The Signal Plot window visualises signal values as time-series
@@ -767,14 +955,16 @@ panels.</p>
 <h2 id="signal-browser">Signal Browser</h2>
 <p>The left sidebar contains a hierarchical browser listing all decoded
 signals, organised by message name. Use the filter box at the top of the
-sidebar to search by message or signal name.</p>
+sidebar to search by message or signal name. Derived signals defined in
+the <strong>Signal Table</strong> are listed too and can be plotted like
+any other signal.</p>
 <h2 id="adding-signals-to-a-plot">Adding Signals to a Plot</h2>
 <p>Drag a signal from the sidebar and drop it onto any panel in the plot
 canvas. Each panel accepts multiple signals and assigns a distinct
 colour automatically (up to eight colours before cycling).</p>
 <p>To remove a signal, right-click anywhere on the panel and select
 <strong>Remove signal</strong> from the context menu.</p>
-<h2 id="layout-1">Layout</h2>
+<h2 id="layout">Layout</h2>
 <p>The toolbar above the canvas contains a layout picker that sets the
 grid arrangement of panels:</p>
 <table>
@@ -809,6 +999,10 @@ grid arrangement of panels:</p>
 </table>
 <p>Changing the layout preserves existing signal assignments where
 possible.</p>
+<h2 id="legend-values">Legend values</h2>
+<p>Each legend entry shows the signal’s current value and unit. While
+you hover a plot, the legend shows the values at the mouse position
+instead; during replay it shows the values at the playback cursor.</p>
 <h2 id="stacked-vs.-shared-axis-mode">Stacked vs. Shared Axis Mode</h2>
 <p>Each panel supports two display modes, toggled from the right-click
 context menu:</p>
@@ -864,80 +1058,7 @@ points.</p>
 </tr>
 </tbody>
 </table>
-<h1 id="dtc-panel">DTC Panel</h1>
-<p>The DTC Panel displays active Diagnostic Trouble Codes (DTCs)
-reported by J1939 nodes on the network. It processes DM1 (active faults)
-and DM2 (previously active faults) messages as they arrive.</p>
-<blockquote>
-<p><strong>License required:</strong> The DTC Panel requires the <em>DTC
-Panel</em> feature in the license. <strong>Protocol
-requirement:</strong> A J1939 database must be loaded for SPN and FMI
-descriptions to appear.</p>
-</blockquote>
-<h2 id="layout-2">Layout</h2>
-<p>The header shows the total count of active DTCs. The
-<strong>Clear</strong> button removes all entries from the list.</p>
-<p>Each row in the table represents one DTC:</p>
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
-<thead>
-<tr>
-<th>Column</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Time</td>
-<td>Session timestamp (seconds) when the DTC was first observed</td>
-</tr>
-<tr>
-<td>Source</td>
-<td>J1939 source address of the node reporting the fault
-(hexadecimal)</td>
-</tr>
-<tr>
-<td>SPN</td>
-<td>Suspect Parameter Number — identifies the system or component</td>
-</tr>
-<tr>
-<td>FMI</td>
-<td>Failure Mode Identifier — describes the type of fault</td>
-</tr>
-<tr>
-<td>OC</td>
-<td>Occurrence count reported by the node</td>
-</tr>
-<tr>
-<td>Description</td>
-<td>Human-readable text combining the SPN name and FMI meaning</td>
-</tr>
-</tbody>
-</table>
-<h2 id="deduplication">Deduplication</h2>
-<p>If the same SPN + FMI combination from the same source address is
-received more than once, the existing row is updated rather than
-creating a duplicate. The occurrence count reflects the latest value
-from the node.</p>
-<h2 id="usage-tips-1">Usage Tips</h2>
-<ul>
-<li>The <strong>Source</strong> column shows the raw J1939 address in
-hex. Cross-reference with the <strong>J1939 Network</strong> window to
-identify the reporting node by manufacturer and function code.</li>
-<li>Sort by <strong>Time</strong> to see the chronological order in
-which faults appeared.</li>
-<li>Sort by <strong>Source</strong> to group all faults from the same
-ECU together.</li>
-</ul>
 <h1 id="freeze-frame">Freeze Frame</h1>
-<blockquote>
-<p><strong>🧪 Beta feature</strong> — part of the current beta.
-Behaviour and the saved file format may still change based on
-feedback.</p>
-</blockquote>
 <p>The Freeze Frame window captures what the bus looked like
 <strong>around the moment a fault appeared</strong> — a window of
 traffic from before and after the trigger, like a scope trigger. Instead
@@ -969,7 +1090,7 @@ running even if the window is closed.</li>
 listed instantly; selecting one extracts and decodes the window around
 it from the log.</li>
 </ul>
-<h2 id="layout-3">Layout</h2>
+<h2 id="layout-1">Layout</h2>
 <p>The window is split into two panels.</p>
 <h3 id="left-panel-snapshot-fault-list">Left panel — snapshot / fault
 list</h3>
@@ -1038,7 +1159,7 @@ the signals that matter, add a label and notes, and save. The file is
 the chosen signals plus the metadata and notes, so it reopens and is
 meaningful on its own (shareable, no original log needed). Use
 <strong>Open .cff…</strong> to view one.</p>
-<h2 id="usage-tips-2">Usage Tips</h2>
+<h2 id="usage-tips-1">Usage Tips</h2>
 <ul>
 <li>Pair freeze frames with the <strong>J1939</strong> window’s DTC tabs
 to correlate a fault code with the operating conditions around it.</li>
@@ -1057,9 +1178,9 @@ channel. Nodes only appear after they have transmitted an Address Claim
 message.</p>
 </blockquote>
 <blockquote>
-<p><strong>🧪 Beta</strong> — the tabbed layout, the full NAME /
-activity / conflict details, the lamp indicators, and the request/clear
-actions below are part of the current beta.</p>
+<p><strong>License required:</strong> the J1939 window requires the
+<em>J1939 Decoder</em> feature. The DTC tabs (Active, Historic, Pending
+/ Permanent) also require the <em>DTC Panel</em> feature.</p>
 </blockquote>
 <p>Everything is keyed by <strong>(channel, source address)</strong>, so
 the same address on two different buses is correctly treated as two
@@ -1107,7 +1228,9 @@ two NAMEs claim one address</td>
 its <strong>lamp status</strong> — malfunction, red-stop, amber-warning
 and protect — drawn as icons with off / on / slow-flash / fast-flash
 states, followed by its active DTC list (SPN, FMI, occurrence count,
-description).</p>
+description). The description comes from the <strong>DTC
+Database</strong> when it has a text for the code; otherwise it is the
+SPN name (from a loaded SPN CSV) and the generic FMI text.</p>
 <p>DM1 is broadcast (~1 Hz), so this tab listens passively and
 reconciles against the latest DM1 per ECU: a code that stops being
 reported is treated as healed. For ECUs that only broadcast while a
@@ -1117,6 +1240,15 @@ recording are kept as a session history rather than dropped.</p>
 <ul>
 <li><strong>Clear</strong> (per ECU) sends a DM11 (clear active DTCs) to
 that address; a top-level <strong>Clear all</strong> broadcasts it.</li>
+<li><strong>Right-click a DTC</strong> for:
+<ul>
+<li><strong>Add / edit text…</strong>: opens the <strong>DTC
+Database</strong> on that code.</li>
+<li><strong>Clear this DTC (DM22)</strong>: asks the ECU to clear just
+that one code (also for previously active codes). The row then shows
+<em>Waiting…</em>, <em>Cleared (ACK)</em>, <em>NACK</em> with the ECU’s
+reason (e.g. <em>Unknown DTC</em>), or <em>No response</em>.</li>
+</ul></li>
 </ul>
 <h3 id="historic-dtcs-dm2">Historic DTCs (DM2)</h3>
 <p>Previously-active faults. DM2 is request/response rather than
@@ -1129,9 +1261,20 @@ responses.</li>
 previously-active DTCs); a top-level <strong>Clear all</strong>
 broadcasts it.</li>
 </ul>
+<h3 id="pending-permanent">Pending / Permanent</h3>
+<ul>
+<li><strong>Pending</strong> DTCs (DM6, DM27) are faults the ECU has
+detected but not yet confirmed.</li>
+<li><strong>Permanent</strong> DTCs (DM28) stay until the ECU’s own
+monitor passes again; a DM11 does not clear them.</li>
+</ul>
+<p>Neither is broadcast: <strong>Request all</strong> buttons ask every
+ECU, and the <strong>Pending</strong> / <strong>Permanent</strong>
+buttons on an ECU’s row ask just that one. The request status (ACK /
+NACK / no response) is shown as on the other tabs.</p>
 <blockquote>
-<p>The clear/request actions require the transmit-capable license
-feature and a live (non-replay) session.</p>
+<p>The clear / request actions need a live session; they are disabled
+during a replay.</p>
 </blockquote>
 <h2 id="multi-packet-transport">Multi-packet transport</h2>
 <p>Diagnostic messages larger than 8 bytes are reassembled automatically
@@ -1139,7 +1282,7 @@ feature and a live (non-replay) session.</p>
 (CMDT)</strong> transfers — with per-session timeouts. Transport
 sessions are isolated per (channel, source address) so concurrent
 transfers on different buses never mix.</p>
-<h2 id="usage-tips-3">Usage Tips</h2>
+<h2 id="usage-tips-2">Usage Tips</h2>
 <ul>
 <li>Confirm all expected ECUs are present in <strong>Active
 ECUs</strong> before diagnosing.</li>
@@ -1423,8 +1566,8 @@ table:</p>
 <td>Waveform animation mode (see below)</td>
 </tr>
 <tr>
-<td>Period mult.</td>
-<td>Waveform speed relative to the frame transmission period</td>
+<td>Cycle</td>
+<td>Time in seconds for one full waveform cycle</td>
 </tr>
 </tbody>
 </table>
@@ -1461,9 +1604,13 @@ changes on each periodic transmission:</p>
 </tr>
 </tbody>
 </table>
-<p>The <strong>Period mult.</strong> setting controls how many frame
-transmissions make up one full waveform cycle. The minimum effective
-cycle is 200 ms.</p>
+<p>The <strong>Cycle</strong> setting is the time in seconds for one
+full waveform: one ramp from min to max, one trip up and back down, or
+one sine period. It does not depend on the signal’s resolution or on the
+message period: every transmission moves the value by the share of the
+cycle that has passed, snapped to a value the signal can carry. The
+cycle can be set from 0.1 s to 3600 s; a cycle shorter than two
+transmissions changes the value on every frame.</p>
 <p>Animated signals (any mode other than Fixed) show the current
 animated value in the value column as read-only. Switch back to Fixed to
 regain manual control.</p>
@@ -1480,7 +1627,7 @@ any database encoding.</p>
 <p>The CAN Statistics window shows real-time bus health metrics for
 every active channel — bus load, traffic counters, error rates, and
 hardware status.</p>
-<h2 id="layout-4">Layout</h2>
+<h2 id="layout-2">Layout</h2>
 <p>The window contains one collapsible section per active channel. The
 section header shows the channel index, device identifier, channel type
 (Physical, Virtual, or Replay), and configured bitrate.</p>
@@ -1626,12 +1773,17 @@ zero, yellow for 1–9, orange for 10–999, red for 1 000 and above.</p>
 and capabilities requires a valid license file; the rest of the
 application runs without one.</p>
 <h2 id="license-file">License File</h2>
-<p>The license is a JSON file placed in the CanLover application data
-directory. It is loaded automatically at startup. No manual import step
-is required — simply copy the license file to the correct location and
-restart the application.</p>
-<p>The expected location on each platform:</p>
+<p>The license is a signed file named <code>canlover.license</code>. To
+install it, use <strong>File → Load License…</strong> and pick the file
+you received: CanLover copies it to its application data folder and
+applies it at once, no restart needed. From then on it is loaded
+automatically at startup.</p>
+<p>The installed location on each platform:</p>
 <table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
 <thead>
 <tr>
 <th>Platform</th>
@@ -1641,18 +1793,21 @@ restart the application.</p>
 <tbody>
 <tr>
 <td>Windows</td>
-<td><code>%APPDATA%\CanLover\license.json</code></td>
+<td><code>%APPDATA%\CanLover\canlover.license</code></td>
 </tr>
 <tr>
 <td>Linux</td>
-<td><code>~/.config/CanLover/license.json</code></td>
+<td><code>~/.config/canlover/canlover.license</code> (or
+<code>$XDG_CONFIG_HOME/canlover/</code>)</td>
 </tr>
 <tr>
 <td>macOS</td>
-<td><code>~/Library/Application Support/CanLover/license.json</code></td>
+<td><code>~/Library/Application Support/CanLover/canlover.license</code></td>
 </tr>
 </tbody>
 </table>
+<p>A <code>canlover.license</code> next to the executable is also picked
+up, which suits portable installs.</p>
 <h2 id="license-properties">License Properties</h2>
 <table>
 <colgroup>
@@ -1691,6 +1846,7 @@ machine</td>
 features after the expiry date. The application continues to run with
 unlicensed features available.</p>
 <h2 id="licensed-features">Licensed Features</h2>
+<p>Each feature is sold on its own; buy only the ones you need.</p>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -1699,53 +1855,69 @@ unlicensed features available.</p>
 <thead>
 <tr>
 <th>Feature</th>
-<th>Description</th>
+<th>Unlocks</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>DBC Decoder</strong></td>
-<td>Signal decoding from DBC and SYM files; enables the Signal Table
-window and decoded overlays in the Raw Trace</td>
+<td>The Signal Table window</td>
+</tr>
+<tr>
+<td><strong>Derived Signals</strong></td>
+<td>Defining derived (calculated) signals in the Signal Table</td>
 </tr>
 <tr>
 <td><strong>Signal Plot</strong></td>
-<td>Time-series signal plotting (Signal Plot window)</td>
+<td>The Signal Plot window</td>
 </tr>
 <tr>
 <td><strong>Node Logic</strong></td>
-<td>Visual scripting canvas — react to CAN events and automate frame
-transmission without writing code</td>
+<td>The Node Logic visual scripting window</td>
 </tr>
 <tr>
 <td><strong>J1939 Decoder</strong></td>
-<td>J1939 PGN/SPN decoding and the J1939 Network window</td>
+<td>The J1939 window: ECU inventory from address claims</td>
 </tr>
 <tr>
 <td><strong>DTC Panel</strong></td>
-<td>J1939 DM1/DM2 diagnostic trouble code display</td>
+<td>The J1939 DTC tabs (active, historic, pending and permanent DTCs,
+DM11 / DM3 / DM22 clearing) and the DTC Database window</td>
 </tr>
 <tr>
 <td><strong>Freeze Frame</strong></td>
-<td>J1939 DM25 freeze frame viewer</td>
-</tr>
-<tr>
-<td><strong>Data Logger</strong></td>
-<td>Session recording and export to ASC, TRC, and BLF formats</td>
+<td>The Freeze Frame window: fault-triggered signal capture, DM25 and
+<code>.cff</code> snapshots</td>
 </tr>
 <tr>
 <td><strong>Database Browser</strong></td>
-<td>DBC/SYM file inspector with bit layout visualisation</td>
+<td>Editing and creating DBC / SYM databases (browsing is free)</td>
+</tr>
+<tr>
+<td><strong>Secure CAN</strong></td>
+<td>AUTOSAR E2E (CRC / counter) and SecOC (CMAC / HMAC) protection of
+sent frames and checking of received frames</td>
+</tr>
+<tr>
+<td><strong>Diagnostics</strong></td>
+<td>The Diagnostics (UDS) window: read / write DIDs, read / clear DTCs,
+security unlock, ECU flashing and authentication</td>
+</tr>
+<tr>
+<td><strong>Data Logger</strong></td>
+<td>Reserved for session recording; recording to ASC, TRC and BLF
+currently needs no license</td>
 </tr>
 </tbody>
 </table>
-<p>Features not listed above (Raw Trace, CAN Statistics, CAN Transmit
-with raw frames, Bus Configuration) are available in all configurations
-without a license.</p>
+<p>Free in every configuration, with no license: Bus Configuration, Raw
+Trace (including UDS / ISO-TP decoding), Bus Statistics, CAN Transmit,
+log replay, session recording, browsing databases in the Database
+Browser, and the Log Converter.</p>
 <h2 id="obtaining-a-license">Obtaining a License</h2>
 <p>Contact the CanLover sales team to purchase a license. Provide your
-machine identifier, which can be found in the <strong>About</strong>
-dialog under <strong>Help → About</strong>. License files are issued per
+hardware fingerprint, shown in the <strong>About</strong> dialog under
+<strong>Help → About CanLover…</strong>. License files are issued per
 machine and cannot be transferred to a different computer.</p>
 <h2 id="license-validation">License Validation</h2>
 <p>CanLover verifies the license signature using an embedded Ed25519
@@ -1899,16 +2071,9 @@ create scripts that react to live CAN traffic — no code required.</p>
 <p><strong>License required:</strong> Node Logic requires the <em>Node
 Logic</em> feature in the license.</p>
 </blockquote>
-<blockquote>
-<p><strong>🧪 Beta</strong> — a <strong>Delay</strong> node for spacing
-out actions (see the flow nodes below), <strong>Send Frame</strong> now
-forces the extended flag automatically for 29-bit IDs so J1939 messages
-transmit correctly, and a running graph keeps executing even when the
-Node Logic window is closed.</p>
-</blockquote>
 <h2 id="opening-the-editor">Opening the Editor</h2>
-<p>Open the Node Logic window from <strong>Windows → Node Logic</strong>
-in the main menu bar. The window contains a toolbar at the top, a log
+<p>Open the Node Logic window from <strong>View → Node Logic</strong> in
+the main menu bar. The window contains a toolbar at the top, a log
 panel, and the node canvas below.</p>
 <h2 id="toolbar">Toolbar</h2>
 <table>
@@ -1986,8 +2151,8 @@ configured channel; exposes named signal values as Float outputs</td>
 </tr>
 <tr>
 <td><strong>OnTimer</strong></td>
-<td>A configurable interval elapses (frame-rate-driven; minimum ≈ 16 ms
-at 60 FPS)</td>
+<td>A configurable interval elapses. The period is kept exactly, even
+when it is shorter than a UI frame</td>
 </tr>
 <tr>
 <td><strong>OnSessionStart</strong></td>
@@ -2042,7 +2207,7 @@ exec output when finished</td>
 outputs the current count</td>
 </tr>
 <tr>
-<td><strong>Delay</strong> <em>(Beta)</em></td>
+<td><strong>Delay</strong></td>
 <td>Waits a configurable number of milliseconds, then continues the
 chain — non-blocking, so timers and the UI keep running. Handy for
 spacing multi-frame sends such as a J1939 BAM sequence</td>
@@ -2142,7 +2307,8 @@ active.</p>
 <tr>
 <td><strong>SendFrame</strong></td>
 <td>Transmits a raw CAN frame with the configured CAN ID, DLC, channel,
-and data bytes</td>
+and data bytes. An ID above 0x7FF is sent as an extended (29-bit)
+frame</td>
 </tr>
 <tr>
 <td><strong>SendSignal</strong></td>
@@ -2284,8 +2450,14 @@ unreachable subgraphs.</p>
 <li><strong>Thread safety</strong>: the entire graph runs on the render
 thread. CAN receive, decode, and TX threads are never touched — a slow
 graph only lowers frame rate, never drops CAN frames.</li>
-<li><strong>OnTimer</strong> fires at most once per rendered frame. At
-60 FPS the minimum effective interval is ≈ 16 ms.</li>
+<li><strong>OnTimer</strong> is checked on each rendered frame and fires
+once for every period that elapsed, so the average rate matches the
+period even below the frame time (e.g. a 5 ms timer fires about 200
+times a second at 60 FPS, in bursts of 3 or 4 per frame). A timer more
+than 64 periods behind (a stalled or minimised window) skips the backlog
+instead of firing it all at once.</li>
+<li>A running graph keeps executing when the Node Logic window is
+closed.</li>
 <li><strong>CAN-driven events</strong> (OnMessageReceived,
 OnDBCMessageReceived, OnSignalChanged) fire synchronously inside
 <code>drain()</code> and therefore see fully decoded signal values for
@@ -2307,7 +2479,7 @@ As…</strong> button saves under a user-chosen name;
 window is closed or a different graph is loaded. It is restored
 automatically when the window is next opened. To include the graph in a
 workspace, use <strong>File → Save Workspace</strong>.</p>
-<h2 id="usage-tips-4">Usage Tips</h2>
+<h2 id="usage-tips-3">Usage Tips</h2>
 <ul>
 <li>Use a <strong>Sequence</strong> node to fan out from a single event
 to multiple action chains.</li>
@@ -2336,5 +2508,801 @@ DBC message on the bus at a fixed rate — drop it on the canvas,
 configure message name and interval, wire up signal value sources, and
 press Run. No event node or exec chain needed.</li>
 </ul>
+<h1 id="secure-can">Secure CAN</h1>
+<p>Secure CAN adds AUTOSAR <strong>E2E</strong> protection (CRC + alive
+counter) and <strong>SecOC</strong> authentication (truncated freshness
+value + MAC) to CanLover:</p>
+<ul>
+<li><strong>Send</strong> protected frames when emulating an ECU, so
+real ECUs accept them. Faults can be injected on purpose.</li>
+<li><strong>Check</strong> received frames and show the result next to
+the decoded signals.</li>
+</ul>
+<blockquote>
+<p><strong>License required:</strong> Secure CAN requires the <em>Secure
+CAN</em> feature in the license. One feature covers both E2E and
+SecOC.</p>
+</blockquote>
+<p>Open the window from <strong>View → Secure CAN</strong>. It has four
+tabs: <strong>Bindings</strong>, <strong>Profiles</strong>,
+<strong>Keys</strong> and <strong>Status</strong>.</p>
+<h2 id="concepts-1">Concepts</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Profile</strong></td>
+<td>How a message is protected: an E2E profile (P01, P02, P04, P05, P11,
+P22) with its data ID, offsets and length, and/or SecOC parameters
+(CMAC-AES-128 or HMAC-SHA-256, data ID, freshness and MAC lengths, key
+ID). Profiles come from ARXML files.</td>
+</tr>
+<tr>
+<td><strong>Binding</strong></td>
+<td>Links a profile to a CAN message (channel + CAN ID), plus the DBC
+signals that carry the CRC, counter, freshness value and MAC.</td>
+</tr>
+<tr>
+<td><strong>Key</strong></td>
+<td>The 128-bit (or longer) secret a SecOC profile refers to by key ID.
+Stored encrypted on this computer, never in workspaces or logs.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="profiles">Profiles</h2>
+<p>CanLover ships one generic ARXML template per E2E profile, plus
+<code>SecOC_CMAC128</code> and <code>SecOC_HMAC256</code>. These
+templates are always available.</p>
+<p>Use <strong>Load ARXML…</strong> to add your OEM’s AUTOSAR 4.x file.
+CanLover reads:</p>
+<ul>
+<li><code>END-TO-END-PROTECTION-SET</code> /
+<code>END-TO-END-DESCRIPTION</code> (E2E),</li>
+<li><code>SECURED-I-PDU</code> + <code>SECURE-COMMUNICATION-PROPS</code>
+(SecOC),</li>
+<li>the frame triggerings that tie a protected PDU to a CAN ID. When
+present, bindings are created automatically.</li>
+</ul>
+<p>Elements CanLover doesn’t support are listed as warnings under the
+file; the rest of the file still loads.</p>
+<h2 id="bindings">Bindings</h2>
+<p>Press <strong>+ New binding</strong>, pick the message and a profile,
+and choose the DBC signals for the CRC / counter / freshness / MAC
+fields. CanLover suggests signals by name (<code>CRC</code>,
+<code>Checksum</code>, <code>Counter</code>, <code>Alive</code>,
+<code>Fresh</code>, <code>MAC</code>, …).</p>
+<h3 id="linked-signals-define-the-layout">Linked signals define the
+layout</h3>
+<p>A linked DBC signal’s start bit, length and byte order decide where
+its field goes. They win over the offsets in the ARXML. An unlinked
+field stays at the profile’s position. Every difference from the ARXML
+is reported in the editor and in the binding’s <strong>Status</strong>
+column:</p>
+<ul>
+<li><strong>Warning</strong> (yellow): the binding still works. ECUs
+configured from the ARXML may reject the frames.</li>
+<li><strong>Error</strong> (red, “Inactive: …”): the binding is
+<strong>inactive</strong>:
+<ul>
+<li>TX frames are not protected, and <strong>Protect</strong> is
+disabled in <strong>CAN Transmit</strong>. Hover it for the reason.</li>
+<li>Received frames report <code>E2E_Status</code> /
+<code>SecOC_Status</code> = <strong>Config error</strong>. They show
+neither OK nor FAIL in <strong>Raw Trace</strong>.</li>
+</ul></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Field</th>
+<th>Warning</th>
+<th>Error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CRC</td>
+<td>Different position; different byte order (multi-byte CRC)</td>
+<td>Different length than the profile’s CRC; not whole bytes</td>
+</tr>
+<tr>
+<td>Counter</td>
+<td>Different position. Shorter: counts 0..2ⁿ−1 (not AUTOSAR compliant).
+Longer: upper bits sent as 0. Max delta counter clamped to the shorter
+range</td>
+<td>0 or more than 32 bits</td>
+</tr>
+<tr>
+<td>Freshness</td>
+<td>Different length than the profile’s freshness TX length (the DBC
+length is used)</td>
+<td>0 bits or longer than the freshness value; not right after the
+authentic bytes</td>
+</tr>
+<tr>
+<td>MAC</td>
+<td>Different length (a shorter MAC adds “weaker authentication”); Intel
+byte order on the right bits</td>
+<td>0 bits or longer than the full MAC (128 / 256); not right after the
+freshness value</td>
+</tr>
+</tbody>
+</table>
+<p>These are also errors:</p>
+<ul>
+<li>The CRC and counter overlap.</li>
+<li>The CRC or counter overlaps the P01 / P11 data ID nibble or the P04
+length / data ID fields.</li>
+<li>An E2E field overlaps the SecOC freshness value or MAC.</li>
+<li>A field lies outside the protected bytes.</li>
+<li>A linked signal isn’t in the message.</li>
+<li>The message is shorter than the protection needs.</li>
+</ul>
+<p>The SecOC layout is fixed: authentic data, then freshness value, then
+MAC, sent MSB first. P04’s length and data ID fields stay at the profile
+offset.</p>
+<p>The editor also warns when the key is missing.</p>
+<p>Per binding you can set <strong>Own E2E data ID</strong> /
+<strong>Own SecOC data ID</strong> to override the profile’s data IDs.
+The checkbox at the start of a binding’s row switches it off without
+deleting it.</p>
+<h2 id="keys">Keys</h2>
+<p>Import a key as hex (<strong>Import</strong>) or from a binary file
+(<strong>Import from file…</strong>), with a key ID and a label. Tick
+<strong>Test key</strong> for development keys.</p>
+<ul>
+<li><strong>Windows:</strong> keys are encrypted with the user’s Windows
+account (DPAPI).</li>
+<li><strong>Linux:</strong> keys are encrypted with a passphrase, asked
+once per session.</li>
+</ul>
+<p>The key bytes are never shown again, written to a workspace, included
+in a diagnostic report, or logged.</p>
+<h2 id="sending-protected-frames">Sending protected frames</h2>
+<p>In <strong>CAN Transmit</strong>, an entry whose message has a
+binding shows a <strong>Protect (E2E / SecOC)</strong> checkbox (on by
+default) and a <strong>Fault</strong> list:</p>
+<table>
+<thead>
+<tr>
+<th>Fault</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No fault</td>
+<td>Correct CRC, counter, freshness and MAC</td>
+</tr>
+<tr>
+<td>Bad CRC</td>
+<td>The CRC byte is corrupted</td>
+</tr>
+<tr>
+<td>Counter skip</td>
+<td>The counter jumps by 2</td>
+</tr>
+<tr>
+<td>Counter repeat</td>
+<td>The counter does not advance</td>
+</tr>
+<tr>
+<td>Stale freshness</td>
+<td>The previous freshness value is reused (a replay)</td>
+</tr>
+<tr>
+<td>Bad MAC</td>
+<td>One MAC bit is flipped</td>
+</tr>
+</tbody>
+</table>
+<p>The counter, freshness and MAC are computed for every send, including
+each periodic repetition. <strong>Send Once</strong> and periodic sends
+share the same sequence. A fault change applies at once. Switching
+<strong>Protect</strong> on or off takes effect at the next
+<strong>Start Periodic</strong>. The Tx rows in <strong>Raw
+Trace</strong> show the frames exactly as they were sent.</p>
+<p><strong>Node Logic</strong> sends (Send Frame, Send Signal, DBC
+message sends and periodic tasks) are protected automatically when the
+message has a binding.</p>
+<h2 id="checking-received-frames">Checking received frames</h2>
+<p>Every frame of a bound message is checked, live or during a
+replay:</p>
+<ul>
+<li><strong>Signal Table / Signal Plot / Node Logic:</strong> the
+message gets two extra signals:
+<ul>
+<li><code>E2E_Status</code>: OK, OK (some lost), Repeated, Wrong
+sequence, CRC error, No new data, Config error</li>
+<li><code>SecOC_Status</code>: Authentic, MAC fail, Replay, FV out of
+window, No key, Unsynced, Malformed, Config error</li>
+</ul></li>
+<li><strong>Raw Trace:</strong> the <strong>Sec</strong> column shows
+<strong>OK</strong> or <strong>FAIL</strong>. Hover a cell for the
+reason. <strong>Only failed</strong> keeps just the failing frames.</li>
+<li><strong>Bus Statistics:</strong> a <strong>Secure CAN
+checks</strong> section counts passed and failed frames per
+message.</li>
+<li><strong>Secure CAN → Status:</strong> per message and direction, the
+passed / failed counts and the last failure reason. <strong>Reset
+counters</strong> starts over.</li>
+</ul>
+<p>Sent frames (Tx) are checked separately from received ones (Rx), so a
+loopback copy never disturbs the received sequence.</p>
+<p>Notes:</p>
+<ul>
+<li>A missing key reports <strong>No key</strong>, not <strong>MAC
+fail</strong>.</li>
+<li>An inactive binding (see <a href="#linked-signals-define-the-layout">Linked signals define the
+layout</a>) reports <strong>Config error</strong>. It is neither passed
+nor failed, and <strong>Secure CAN → Status</strong> shows the reason in
+red.</li>
+<li>With a truncated freshness value, SecOC shows
+<strong>Unsynced</strong> until a frame authenticates. Unsynced does not
+count as a failure.</li>
+<li>Seeking or looping a replay restarts the counter and freshness
+tracking.</li>
+</ul>
+<h1 id="diagnostics-uds">Diagnostics (UDS)</h1>
+<p>The Diagnostics window talks UDS (ISO 14229) over ISO-TP (ISO
+15765-2) to one ECU. You build a <strong>sequence</strong> of steps, for
+example <em>extended session → unlock → write DID</em>, run it, and see
+each step’s result. Typical sequences:</p>
+<ul>
+<li>read the ECU identification DIDs,</li>
+<li>read and clear DTCs,</li>
+<li>write a DID behind a security level,</li>
+<li>flash a bootloader image from a <code>.hex</code>, <code>.s19</code>
+or <code>.bin</code> file.</li>
+</ul>
+<p>Sequences are saved as <code>.udsseq</code> files and kept in the
+workspace.</p>
+<blockquote>
+<p><strong>License required:</strong> the window requires the
+<em>Diagnostics</em> feature in the license.</p>
+</blockquote>
+<p>Open it from <strong>View → Diagnostics (UDS)</strong>. Running needs
+a hardware session: replay sessions can’t send.</p>
+<h2 id="tester-ecu-addressing">Tester / ECU addressing</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TX ID / RX ID</strong></td>
+<td>Request and response CAN IDs. <strong>Presets</strong> fills in
+0x7E0 / 0x7E8, or 29-bit normal fixed addressing (0x18DA*TA**SA*) from
+an ECU and tester address.</td>
+</tr>
+<tr>
+<td><strong>Extended addressing</strong></td>
+<td>The first data byte carries the target / source address.</td>
+</tr>
+<tr>
+<td><strong>CAN FD / BRS</strong></td>
+<td>Send FD frames (up to 64 bytes).</td>
+</tr>
+<tr>
+<td><strong>Padding</strong></td>
+<td>Pad frames to the full length with the given byte.</td>
+</tr>
+<tr>
+<td><strong>Block size / STmin (our FC)</strong></td>
+<td>What CanLover asks the ECU for in its flow control frames.</td>
+</tr>
+<tr>
+<td><strong>P2 / P2* / Margin</strong></td>
+<td>Response timeouts. The ECU’s own values from the session response
+replace P2 and P2*; the margin is added for bus latency.</td>
+</tr>
+<tr>
+<td><strong>Tester present</strong></td>
+<td>Sends 0x3E 80 periodically while a sequence runs, to keep a
+non-default session open.</td>
+</tr>
+<tr>
+<td><strong>Variant</strong></td>
+<td>Free text passed to the seed-key DLL or Lua script.</td>
+</tr>
+</tbody>
+</table>
+<p>Requests are physical only. Functional addressing (0x7DF) is not
+supported.</p>
+<h2 id="steps">Steps</h2>
+<p>Add steps with <strong>+ Add step</strong>. Select a row to edit it
+on the right. <strong>Duplicate</strong>, <strong>Delete</strong> and
+the arrows reorder the list. Each step has:</p>
+<ul>
+<li><strong>Enabled</strong>: disabled steps are skipped.</li>
+<li><strong>Stop on failure</strong> (default on): a failed step skips
+the rest of the sequence.</li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Step</th>
+<th>Service</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raw request</td>
+<td>any</td>
+<td>Hex bytes, sent as-is. The response is shown in hex.</td>
+</tr>
+<tr>
+<td>Session</td>
+<td>0x10</td>
+<td>Default, programming, extended or any value.</td>
+</tr>
+<tr>
+<td>ECU reset</td>
+<td>0x11</td>
+<td>Hard, key off/on, soft.</td>
+</tr>
+<tr>
+<td>Tester present</td>
+<td>0x3E</td>
+<td>One request.</td>
+</tr>
+<tr>
+<td>Security unlock</td>
+<td>0x27</td>
+<td>Seed level plus a key source (see below).</td>
+</tr>
+<tr>
+<td>Read DIDs</td>
+<td>0x22</td>
+<td>One or more DIDs (<code>F190, F18C</code>). Values are shown as hex
+and text.</td>
+</tr>
+<tr>
+<td>Write DID</td>
+<td>0x2E</td>
+<td>Value in hex or ASCII.</td>
+</tr>
+<tr>
+<td>Read DTCs</td>
+<td>0x19 02</td>
+<td>Status mask. DTCs are shown with their status bits.</td>
+</tr>
+<tr>
+<td>DTC count</td>
+<td>0x19 01</td>
+<td>Status mask.</td>
+</tr>
+<tr>
+<td>Clear DTCs</td>
+<td>0x14</td>
+<td>Group (FFFFFF = all).</td>
+</tr>
+<tr>
+<td>Routine</td>
+<td>0x31</td>
+<td>Start / stop / results, routine ID, option bytes.</td>
+</tr>
+<tr>
+<td>Download</td>
+<td>0x34 / 0x36 / 0x37</td>
+<td>Flashes a firmware file (see below).</td>
+</tr>
+<tr>
+<td>Authenticate</td>
+<td>0x29</td>
+<td>Certificate-based authentication (see below).</td>
+</tr>
+<tr>
+<td>Delay</td>
+<td>—</td>
+<td>Wait a number of milliseconds.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Run all</strong> runs the enabled steps in order. <strong>Run
+selected</strong> runs one step. <strong>Stop</strong> aborts after the
+current request. The <strong>Results</strong> tab shows each step’s
+outcome, negative responses with their NRC name, and the time taken. The
+<strong>Log</strong> tab lists every request and response with
+timestamps (<strong>Copy</strong> puts it on the clipboard). Frames also
+appear in the Raw Trace, labelled as ISO-TP frames with each UDS message
+decoded (see <a href="03_raw_trace.md#uds--iso-tp-decoding">Raw
+Trace</a>).</p>
+<h3 id="templates">Templates</h3>
+<p><strong>New</strong> offers four ready-made sequences: <em>Read ECU
+identification</em>, <em>Read &amp; clear DTCs</em>, <em>Write DID</em>,
+and <em>Flash ECU</em>. <em>Flash ECU</em> runs: extended session →
+disable DTC setting → disable communication → programming session →
+unlock → download with erase → check routine (0xFF01) → hard reset.
+Adjust the routine IDs and security level to your bootloader.</p>
+<h2 id="security-unlock-key-sources">Security unlock: key sources</h2>
+<p>The unlock step requests a seed, computes the key and sends it. The
+key comes from:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Source</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Seed-key DLL</strong></td>
+<td>A standard seed-key DLL exporting <code>GenerateKeyEx</code>, as
+shipped by OEMs and tool vendors. It must match CanLover’s architecture
+(64-bit on Windows); a 32-bit DLL can’t be loaded.</td>
+</tr>
+<tr>
+<td><strong>Lua script</strong></td>
+<td>Your own algorithm in a small Lua file (below).</td>
+</tr>
+<tr>
+<td><strong>Fixed key</strong></td>
+<td>Always send the same key (hex). For bench ECUs.</td>
+</tr>
+<tr>
+<td><strong>XOR mask</strong></td>
+<td>Key = seed XOR a repeating mask. For bench ECUs.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="lua-scripts">Lua scripts</h3>
+<p>A script defines one function:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode lua"><code class="sourceCode lua"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> generate_key<span class="op">(</span><span class="va">level</span><span class="op">,</span> <span class="va">seed</span><span class="op">,</span> <span class="va">variant</span><span class="op">)</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- level   : seed level requested (0x01, 0x03, ...)</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- seed    : table of seed bytes, seed[1] is the first byte</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- variant : the Variant text from the window (&quot;&quot; when empty)</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> <span class="op">{</span> <span class="dv">0x12</span><span class="op">,</span> <span class="dv">0x34</span> <span class="op">}</span>   <span class="co">-- key bytes, a binary string, or nil for &quot;no key&quot;</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="kw">end</span></span></code></pre></div>
+<p>Lua 5.4 has integer bit operators
+(<code>&amp; | ~ &lt;&lt; &gt;&gt;</code>).
+<code>error(&quot;message&quot;)</code> fails the step and shows the message.</p>
+<p>Scripts run in a sandbox: only <code>string</code>,
+<code>table</code>, <code>math</code>, <code>utf8</code> and the base
+functions are available. There is no <code>io</code>, <code>os</code>,
+<code>package</code>, <code>require</code>, <code>load</code>,
+<code>loadfile</code> or <code>dofile</code>. A script running more than
+about 10 million instructions, or using more than 16 MB, is stopped.</p>
+<p>CanLover ships two examples in the <code>uds</code> folder next to
+the application:</p>
+<ul>
+<li><code>xor_mask.lua</code>: XOR with a repeating mask.</li>
+<li><code>rotate_add.lua</code>: a 32-bit rotate / XOR / add algorithm
+with a secret per level.</li>
+</ul>
+<h2 id="flashing-download-step">Flashing (Download step)</h2>
+<p>Pick a firmware file. The address and size come from the file:</p>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Extensions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intel HEX</td>
+<td><code>.hex</code>, <code>.ihex</code> (record types 00–05)</td>
+</tr>
+<tr>
+<td>Motorola S-record</td>
+<td><code>.s19</code>, <code>.s28</code>, <code>.s37</code>,
+<code>.srec</code>, <code>.mot</code></td>
+</tr>
+<tr>
+<td>Raw binary</td>
+<td><code>.bin</code>: give the load address in the step</td>
+</tr>
+</tbody>
+</table>
+<p>Checksums are verified. Contiguous data is merged into segments, and
+overlapping data is an error. The step shows the parsed segments before
+you run.</p>
+<p>For each segment the step:</p>
+<ol type="1">
+<li>optionally erases it with RoutineControl (default routine 0xFF00,
+with the address and size as options),</li>
+<li>sends RequestDownload (0x34) with the address and size, using the
+configured data format and address / size widths,</li>
+<li>sends TransferData (0x36) blocks sized to the ECU’s maximum block
+length,</li>
+<li>sends RequestTransferExit (0x37).</li>
+</ol>
+<p>A progress bar shows the bytes sent.</p>
+<h2 id="authentication-0x29">Authentication (0x29)</h2>
+<p>The Authenticate step proves CanLover’s identity with a certificate
+and private key:</p>
+<ul>
+<li><strong>Certificate exchange (PKI)</strong>: CanLover sends its
+certificate and signs the ECU’s challenge. With
+<strong>Bidirectional</strong> it also checks the ECU’s certificate
+against the CA file and the ECU’s signature over CanLover’s
+challenge.</li>
+<li><strong>Challenge-response</strong>: the ECU sends a challenge,
+CanLover signs it. The CA file holds the ECU’s public certificate if the
+ECU’s answer should be checked.</li>
+</ul>
+<p>Files are PEM: the client certificate, an
+<strong>unencrypted</strong> private key (EC, RSA or Ed25519) and
+optionally a CA certificate. Signatures use SHA-256 (Ed25519 signs the
+message itself).</p>
+<p>Payload details of 0x29 vary between OEMs. Not supported yet:
+symmetric (CMAC) authentication, passphrase-protected keys, and
+ephemeral key exchange.</p>
+<h2 id="saving-and-opening">Saving and opening</h2>
+<p><strong>Save</strong> / <strong>Save as…</strong> write a
+<code>.udsseq</code> file (JSON) with the addressing settings and the
+steps. Paths to firmware files, DLLs, scripts and certificates are
+stored relative to the <code>.udsseq</code> file when they are in the
+same folder or below, so a folder can be moved or shared as a whole. The
+files themselves are never embedded. <strong>Open…</strong> loads a
+sequence. The step editor shows those paths the same way, relative to
+the <code>.udsseq</code> file (or just the file name for a file
+elsewhere); hover a path field for the full path. A path you type is
+read relative to what the field shows, and an absolute path is used as
+is.</p>
+<p>The current sequence is also saved in the workspace, so the window
+comes back as you left it.</p>
+<h1 id="log-converter">Log Converter</h1>
+<p>The Log Converter turns a recording into another format:</p>
+<ul>
+<li><strong>Raw to raw:</strong> ASC, TRC and BLF to each other, to hand
+a log to someone using another tool.</li>
+<li><strong>Raw to signals:</strong> CSV, MATLAB <code>.mat</code> or
+ASAM MDF4 <code>.mf4</code>, to analyse signal values in Excel, MATLAB /
+Simulink, asammdf, CANape and similar tools. The frames are decoded
+first with your DBC / SYM databases and J1939 decoding.</li>
+</ul>
+<p>Open it from <strong>View → Log Converter</strong>. It works on
+files: no bus session is needed, and it is free (no licence flag).</p>
+<h2 id="source-logs">Source logs</h2>
+<p><strong>Add files…</strong> adds one or more <code>.asc</code>,
+<code>.trc</code> or <code>.blf</code> files. Each file converts to its
+own output. With several files, <strong>Join into one output</strong>
+writes a single output instead, with the files one after the other in
+the order listed.</p>
+<h2 id="output">Output</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Format</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ASC / TRC / BLF</td>
+<td>The frames, unchanged (channel filter and time range applied)</td>
+</tr>
+<tr>
+<td>CSV, one row per sample</td>
+<td><code>time, channel, message, signal, value, unit</code> (optional
+<code>label</code>): every sample, no resampling</td>
+</tr>
+<tr>
+<td>CSV, one column per signal</td>
+<td>One row per raster step (10 ms by default), each column holding the
+signal’s last value</td>
+</tr>
+<tr>
+<td>MATLAB <code>.mat</code></td>
+<td>One struct per signal with <code>.time</code>, <code>.value</code>
+and <code>.unit</code> (MAT version 5)</td>
+</tr>
+<tr>
+<td>ASAM MDF4 <code>.mf4</code></td>
+<td>One channel group per message: a time master channel, one channel
+per signal, value tables as text conversions</td>
+</tr>
+</tbody>
+</table>
+<p>Outputs go next to each source file, or into the <strong>Output
+folder</strong> you choose. The line under the folder shows the file
+name that will be written; a file never overwrites its own source
+(<code>_converted</code> is added).</p>
+<h2 id="channels-and-time-range">Channels and time range</h2>
+<p><strong>From / To</strong> keep only part of the recording (seconds
+from its start; To 0 = to the end). After a <strong>Scan</strong>, the
+channel table lists the channels in the logs: untick
+<strong>Keep</strong> to leave a channel out, or change <strong>Output
+channel</strong> to renumber it (for example channel 2 → 1).</p>
+<h2 id="databases-signal-formats">Databases (signal formats)</h2>
+<ul>
+<li><strong>Bus Configuration channels</strong> uses the DBC / SYM /
+J1939 settings of the channels in Bus Configuration.</li>
+<li><strong>Pick for this conversion</strong> lists the log’s channels
+(after a Scan): choose a DBC, a SYM file and / or J1939 (with an SPN
+list) per channel. These choices apply to the converter only.</li>
+</ul>
+<p>After a Scan, a warning lists the IDs that gave no signals, by
+channel: usually a missing database.</p>
+<h2 id="signals">Signals</h2>
+<p><strong>Scan</strong> reads the logs once and lists every signal with
+its unit and number of samples. Untick signals to keep a wide CSV or a
+<code>.mat</code> file small; <strong>Search</strong>,
+<strong>All</strong> and <strong>None</strong> help with long lists.
+Without a Scan, every signal is exported.</p>
+<p>Signal names are <code>Message.Signal</code>. When the same message
+comes from several channels, the channel is added
+(<code>EngineData.Speed[ch1]</code>); for J1939, the PGN name is the
+message, and the source address is added when several ECUs send it
+(<code>EEC1.Engine Speed[SA 03]</code>). Multiplexed signals only have
+values while their multiplexor selects them: there are no made-up zeros.
+In <code>.mat</code> files, names become valid MATLAB identifiers
+(<code>EngineData_Speed_ch1</code>).</p>
+<h2 id="csv-options">CSV options</h2>
+<ul>
+<li><strong>Delimiter</strong> and <strong>Decimal</strong>: use
+<code>;</code> or Tab with comma decimals, for Excel in locales that
+write <code>1,5</code>.</li>
+<li><strong>Absolute time</strong> writes local date and time (ISO 8601)
+instead of seconds, when the log records its start (ASC
+<code>date</code> line, BLF header).</li>
+<li><strong>Value-label column</strong> (one row per sample): the
+value-table text, such as <code>Second</code> for gear 2.</li>
+</ul>
+<h2 id="running">Running</h2>
+<p><strong>Convert</strong> runs in the background with a progress bar;
+<strong>Cancel</strong> stops it and removes the unfinished file. Signal
+exports read each log twice (once to count, once to write), so memory
+stays small even for multi-gigabyte BLF files. The summary shows the
+frames read, frames decoded, signals and the files written.</p>
+<p>The window’s settings, sources and per-conversion databases are saved
+in the workspace.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>Bitrates are not carried over to raw outputs: the readers don’t
+record them.</li>
+<li>Derived signals and Secure CAN results are not exported.</li>
+<li>MAT files are version 5: one signal can hold up to about 134 million
+samples.</li>
+</ul>
+<h1 id="dtc-database">DTC Database</h1>
+<p>The <strong>DTC Database</strong> window holds your own texts for
+diagnostic trouble codes, for both J1939 (SPN + FMI) and UDS (3-byte
+DTC). Once a code has a text, the <strong>J1939</strong>, <strong>Freeze
+Frame</strong> and <strong>Diagnostics (UDS)</strong> windows show it
+next to the code. No SPN CSV is needed.</p>
+<blockquote>
+<p><strong>License:</strong> part of the <strong>DTC panel</strong>
+feature, the same one that unlocks the J1939 DTC tabs.</p>
+</blockquote>
+<p>The database is stored as <strong>ODX</strong> (ISO 22901), the open
+standard for diagnostic data. CanLover reads <code>.odx</code>,
+<code>.odx-d</code> and <code>.pdx</code> files and writes
+<code>.odx-d</code>.</p>
+<h2 id="toolbar-1">Toolbar</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Button</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New</td>
+<td>Start an empty database</td>
+</tr>
+<tr>
+<td>Open…</td>
+<td>Load an <code>.odx</code>, <code>.odx-d</code> or <code>.pdx</code>
+file</td>
+</tr>
+<tr>
+<td>Save</td>
+<td>Write back to the open file. A <code>.pdx</code> is never rewritten:
+Save asks for a new <code>.odx-d</code></td>
+</tr>
+<tr>
+<td>Save as…</td>
+<td>Write to a new <code>.odx-d</code> file</td>
+</tr>
+</tbody>
+</table>
+<p>The file name is shown after the buttons, with <code>*</code> when
+there are unsaved changes. New and Open ask before throwing unsaved
+changes away.</p>
+<h2 id="editing">Editing</h2>
+<ul>
+<li><strong>+ J1939</strong> / <strong>+ UDS</strong> add an entry; edit
+the code and text in the table.</li>
+<li><strong>FMI “any”</strong> makes one text cover every FMI of an SPN.
+An exact SPN + FMI entry wins over an “any” entry. With “any”, the J1939
+window also shows the generic FMI description, e.g. <em>Coolant
+temperature — Data valid but above normal operational range</em>.</li>
+<li>The filter matches the code or the text.</li>
+<li><strong>x</strong> deletes an entry.</li>
+</ul>
+<p>The quickest way to add a text is from the place you see the code:
+<strong>right-click a DTC</strong> in the J1939 DTC lists or in the
+Diagnostics DTC results and pick <strong>Add / edit text…</strong>. The
+DTC Database window opens on that entry, creating it if needed.</p>
+<h2 id="import-spns-from-an-ecu-dm24">Import SPNs from an ECU
+(DM24)</h2>
+<p>DM24 lists the SPNs an ECU supports. Pick the channel and ECU address
+and press <strong>Request DM24</strong> (live session only). Each ECU
+that answers is listed with the number of its SPNs not yet in the
+database; <strong>Add</strong> creates an empty J1939 entry for each of
+them. Existing entries and texts are never changed.</p>
+<h2 id="workspaces-1">Workspaces</h2>
+<p>The workspace remembers the open file and reloads it. Unsaved changes
+are kept in the workspace too, so they are not lost when you close
+CanLover without saving.</p>
+<h2 id="j1939-codes-in-odx">J1939 codes in ODX</h2>
+<p>ODX has no standard field for J1939 SPN / FMI, so CanLover stores
+them like this:</p>
+<table>
+<thead>
+<tr>
+<th>ODX element</th>
+<th>J1939 entry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TROUBLE-CODE</code></td>
+<td><code>(SPN &lt;&lt; 5) \| FMI</code> (FMI 0 for an “any” entry)</td>
+</tr>
+<tr>
+<td><code>DISPLAY-TROUBLE-CODE</code></td>
+<td><code>SPN 110 FMI 0</code>, or <code>SPN 110</code> for “any”</td>
+</tr>
+<tr>
+<td><code>TEXT</code></td>
+<td>The description</td>
+</tr>
+</tbody>
+</table>
+<p>When reading, a DTC whose display code has the form
+<code>SPN n</code> or <code>SPN n FMI m</code> is a J1939 code; every
+other DTC is a UDS code (<code>TROUBLE-CODE</code> = the 3-byte DTC).
+DTCs from every diagnostic layer in the file (base variants, ECU
+variants, …) are read.</p>
+<h2 id="coming-from-candelastudio">Coming from CANdelaStudio</h2>
+<p>CanLover does not read <code>.cdd</code> files. Export the diagnostic
+description from Vector CANdelaStudio as ODX and open the
+<code>.odx-d</code> / <code>.pdx</code> here. To have J1939 codes
+recognised, set their display codes to the <code>SPN n FMI m</code> form
+above.</p>
 </body>
 </html>
