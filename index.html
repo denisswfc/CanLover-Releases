@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CanLover — CAN Bus Analyzer | Free CANalyzer Alternative for Linux &amp; Windows</title>
-  <meta name="description" content="A modern, lightweight CAN bus analyzer for Linux and Windows. The free alternative to Vector CANalyzer and PEAK PCAN-View — native SocketCAN, DBC/SYM decoding, J1939, Signal Plot, and more." />
-  <meta name="keywords" content="CAN bus analyzer, CANalyzer alternative, PCAN-View alternative, SocketCAN GUI, DBC file viewer, J1939 analyzer, CAN logger, CAN bus software linux, CAN bus software windows, embedded systems, automotive engineering, EV CAN bus, IXXAT VCI, ZLG ZLGCAN, USBCANFD" />
+  <meta name="description" content="A modern CAN bus analyzer and diagnostics tool for Linux and Windows. Free core, with modules for DBC/SYM decoding, signal plots, J1939 and UDS diagnostics, ECU flashing, AUTOSAR E2E / SecOC and MDF4 export." />
+  <meta name="keywords" content="CAN bus analyzer, CANalyzer alternative, PCAN-View alternative, SocketCAN GUI, DBC file viewer, J1939 analyzer, UDS diagnostics, ECU flashing, AUTOSAR E2E, SecOC, MDF4 converter, ODX, CAN logger, CAN bus software linux, CAN bus software windows, embedded systems, automotive engineering, EV CAN bus, IXXAT VCI, ZLG ZLGCAN, USBCANFD" />
 
   <!-- SEO: indexing -->
   <meta name="robots" content="index, follow" />
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://canlover.mcv-sw.com/" />
   <meta property="og:title" content="CanLover — Free CAN Bus Analyzer | CANalyzer Alternative for Linux &amp; Windows" />
-  <meta property="og:description" content="A modern, lightweight CAN bus analyzer for Linux and Windows. The free alternative to Vector CANalyzer and PEAK PCAN-View — native SocketCAN, DBC/SYM decoding, J1939, Signal Plot, and more." />
+  <meta property="og:description" content="A modern CAN bus analyzer and diagnostics tool for Linux and Windows. Free core, with modules for DBC/SYM decoding, signal plots, J1939 and UDS diagnostics, ECU flashing, AUTOSAR E2E / SecOC and MDF4 export." />
   <meta property="og:image" content="https://canlover.mcv-sw.com/og-image.png" />
   <meta property="og:site_name" content="CanLover" />
   <meta property="og:locale" content="en_US" />
@@ -23,7 +23,7 @@
   <!-- SEO: Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="CanLover — Free CAN Bus Analyzer | CANalyzer Alternative for Linux &amp; Windows" />
-  <meta name="twitter:description" content="A modern, lightweight CAN bus analyzer for Linux and Windows. The free alternative to Vector CANalyzer and PEAK PCAN-View — native SocketCAN, DBC/SYM decoding, J1939, Signal Plot, and more." />
+  <meta name="twitter:description" content="A modern CAN bus analyzer and diagnostics tool for Linux and Windows. Free core, with modules for DBC/SYM decoding, signal plots, J1939 and UDS diagnostics, ECU flashing, AUTOSAR E2E / SecOC and MDF4 export." />
   <meta name="twitter:image" content="https://canlover.mcv-sw.com/og-image.png" />
 
   <!-- SEO: Structured data (Google rich results) -->
@@ -32,9 +32,10 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "CanLover",
+    "softwareVersion": "1.3.0",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Linux, Windows",
-    "description": "A modern, lightweight CAN bus analyzer for Linux and Windows. The free alternative to Vector CANalyzer and PEAK PCAN-View — native SocketCAN, DBC/SYM decoding, J1939, Signal Plot, and more.",
+    "description": "A modern CAN bus analyzer and diagnostics tool for Linux and Windows. Free core, with modules for DBC/SYM decoding, signal plots, J1939 and UDS diagnostics, ECU flashing, AUTOSAR E2E / SecOC and MDF4 export.",
     "url": "https://canlover.mcv-sw.com/",
     "offers": {
       "@type": "Offer",
@@ -42,7 +43,7 @@
       "price": "0",
       "description": "Free core with modular paid add-ons"
     },
-    "keywords": "CAN bus analyzer, CANalyzer alternative, PCAN-View alternative, SocketCAN GUI, DBC file viewer, J1939 analyzer, CAN logger, automotive, embedded systems, EV, SocketCAN, DBC, PEAK, Vector, Kvaser, IXXAT, ZLG",
+    "keywords": "CAN bus analyzer, CANalyzer alternative, PCAN-View alternative, SocketCAN GUI, DBC file viewer, J1939 analyzer, UDS diagnostics, ECU flashing, AUTOSAR E2E, SecOC, MDF4, CAN logger, automotive, embedded systems, EV, SocketCAN, DBC, PEAK, Vector, Kvaser, IXXAT, ZLG",
     "author": {
       "@type": "Organization",
       "name": "CanLover"
@@ -1221,6 +1222,49 @@
     ::-webkit-scrollbar-thumb { background: var(--surface1); border-radius: 4px; }
     ::-webkit-scrollbar-thumb:hover { background: var(--surface2); }
 
+    .feature-body code {
+      font-family: var(--mono);
+      font-size: 0.85em;
+      color: var(--teal);
+    }
+
+    /* ── Tutorials section ────────────────────────────────────────────────── */
+    .tutorials { padding: 5rem 0; }
+    .tutorials-header { text-align: center; margin-bottom: 2.5rem; }
+    .tutorials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .tutorial-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--mantle);
+      border: 1px solid var(--surface0);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      color: inherit;
+      text-decoration: none;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+    .tutorial-card:hover { border-color: var(--blue); transform: translateY(-2px); }
+    .tutorial-thumb {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: var(--surface0);
+    }
+    .tutorial-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .tutorial-thumb::after {
+      content: '▶';
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2rem; color: #fff;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+      opacity: 0.85;
+    }
+    .tutorial-info { padding: 0.9rem 1rem 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+    .tutorial-title { font-size: 0.9rem; font-weight: 600; color: var(--text); line-height: 1.4; }
+
     /* ── Releases section ─────────────────────────────────────────────────── */
     .releases {
       padding: 6rem 0;
@@ -1385,6 +1429,7 @@
         <li><a href="#platforms">Platforms</a></li>
         <li><a href="#licensing">Licensing</a></li>
         <li><a href="#comparison">Comparison</a></li>
+        <li><a href="#tutorials">Tutorials</a></li>
         <li><a href="#releases">Releases</a></li>
         <li><a href="documentation.html">Docs</a></li>
         <li><a href="community.html">Community</a></li>
@@ -1422,22 +1467,23 @@
         <!-- Left: copy -->
         <div>
           <div class="hero-eyebrow">
-            <span class="badge badge--blue">v1.0</span>
+            <span class="badge badge--blue">v1.3</span>
             <span class="badge badge--teal">SocketCAN Native</span>
             <span class="badge badge--mauve">ImGui · C++20</span>
           </div>
 
           <h1 class="hero-title">
-            Professional<br>
-            <span>CAN Bus Analysis</span><br>
-            for engineers.
+            Analyse, diagnose<br>
+            and secure<br>
+            <span>your CAN bus.</span>
           </h1>
 
           <p class="hero-subtitle">
-            Inspect, decode, record, and replay CAN bus traffic with a modern,
-            lightweight, cross-platform tool. The free alternative to Vector CANalyzer
-            and PEAK PCAN-View — built from the ground up for automotive, EV,
-            and embedded systems engineers.
+            Inspect, decode, record and replay CAN traffic — then go further:
+            J1939 and UDS diagnostics, ECU flashing, AUTOSAR E2E / SecOC and
+            MDF4 export, in one modern, lightweight tool for Linux and Windows.
+            A free alternative to Vector CANalyzer and PEAK PCAN-View, built for
+            automotive, EV and embedded systems engineers.
           </p>
 
           <div class="hero-ctas">
@@ -1458,8 +1504,8 @@
             <span class="badge">PEAK PCANBasic</span>
             <span class="badge">Vector XL</span>
             <span class="badge">Kvaser CANlib</span>
-            <span class="badge badge--yellow">IXXAT VCI · Beta</span>
-            <span class="badge badge--yellow">ZLG ZLGCAN · Beta</span>
+            <span class="badge">IXXAT VCI</span>
+            <span class="badge">ZLG ZLGCAN</span>
           </div>
         </div>
 
@@ -1515,13 +1561,13 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
             </svg>
-            IXXAT VCI <span class="badge badge--yellow" style="margin-left:0.4rem;">Beta</span>
+            IXXAT VCI
           </div>
           <div class="trust-item">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
             </svg>
-            ZLG ZLGCAN <span class="badge badge--yellow" style="margin-left:0.4rem;">Beta</span>
+            ZLG ZLGCAN
           </div>
           <div class="trust-divider"></div>
           <div class="trust-item">
@@ -1545,6 +1591,13 @@
             </svg>
             ASC / TRC / BLF logs
           </div>
+          <div class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+            </svg>
+            ODX · ARXML
+          </div>
         </div>
       </div>
     </div>
@@ -1558,7 +1611,7 @@
       <div class="features-header">
         <div class="section-label">Capabilities</div>
         <h2 class="section-title">Everything you need<br>to work with CAN bus</h2>
-        <p class="section-sub">From raw frame capture to J1939 diagnostics — all in one professional tool with a modular licensing model so you only pay for what you use.</p>
+        <p class="section-sub">From raw frame capture to J1939 and UDS diagnostics, ECU flashing and AUTOSAR security — all in one tool, with a modular licensing model so you only pay for what you use.</p>
       </div>
 
       <div class="features-grid">
@@ -1571,9 +1624,10 @@
             </svg>
           </div>
           <div class="feature-title">Bus Configuration<span class="badge badge--green">Free</span></div>
-          <p class="feature-body">Add multiple CAN channels — physical hardware or virtual. Set bitrate per channel, attach DBC/SYM databases, and connect or disconnect with one click. Logs to ASC, TRC, and BLF simultaneously.</p>
+          <p class="feature-body">Add channels from any mix of adapters in one session — PEAK, Vector, Kvaser, IXXAT, ZLG or SocketCAN. Set the bitrate per channel, find it with a bitrate scan, attach DBC / SYM databases, and record to ASC, TRC and BLF at the same time.</p>
           <div class="feature-pills">
-            <span class="pill">Multi-channel</span>
+            <span class="pill">Multi-adapter</span>
+            <span class="pill">Bitrate scan</span>
             <span class="pill">ASC · TRC · BLF</span>
             <span class="pill">DBC / SYM</span>
           </div>
@@ -1587,12 +1641,12 @@
             </svg>
           </div>
           <div class="feature-title">Raw Trace<span class="badge badge--green">Free</span></div>
-          <p class="feature-body">Live scrolling frame trace with a 2000-frame ring buffer. Switch between scrolling and unique-ID view. Real-time text filter, cycle-time tracking, TX-frame highlighting, and timestamp/DLC/hex columns.</p>
+          <p class="feature-body">Live frame trace or one row per ID with cycle times and decoded signals. Filter as you type, sort any column, and see TX frames highlighted. Frames on the UDS connection are labelled with their ISO-TP type, and each complete UDS message is decoded.</p>
           <div class="feature-pills">
-            <span class="pill">2000-frame buffer</span>
             <span class="pill">Unique-ID view</span>
+            <span class="pill">Cycle times</span>
+            <span class="pill">ISO-TP / UDS decode</span>
             <span class="pill">Live filter</span>
-            <span class="pill">TX highlight</span>
           </div>
         </div>
 
@@ -1603,49 +1657,30 @@
               <rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/>
             </svg>
           </div>
-          <div class="feature-title">Signal Table <span class="tag tag--license">DbcDecoder</span><span class="badge badge--yellow">⚙ Beta</span></div>
-          <p class="feature-body">Live decoded signal values from your DBC or SYM database. Columns show message name, signal name, physical value with unit, type, and last-update time. Filterable and freezable.</p>
+          <div class="feature-title">Signal Table <span class="tag tag--license">DBC Decoder</span></div>
+          <p class="feature-body">Pick the signals you care about from any message and watch their live values side by side. Add derived signals — calculated from others, like power from voltage and current, with integrate, derivative, min / max hold or moving average.</p>
           <div class="feature-pills">
             <span class="pill">Physical values</span>
-            <span class="pill">Filterable</span>
-            <span class="pill">Freezable</span>
+            <span class="pill">Derived signals</span>
+            <span class="pill">Freeze</span>
+            <span class="pill">Filter</span>
           </div>
         </div>
 
-        <!-- Node Logic — wide card -->
-        <div class="feature-card feature-card--wide" style="--card-accent: linear-gradient(90deg, var(--mauve), var(--lavender));">
-          <div class="feature-icon" style="background:rgba(203,166,247,0.12);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#cba6f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/>
-              <line x1="7" y1="6" x2="17" y2="6"/><line x1="5" y1="8" x2="11" y2="16"/><line x1="19" y1="8" x2="13" y2="16"/>
-            </svg>
-          </div>
-          <div class="feature-title">Node Logic <span class="tag tag--license">NodeLogic</span> <span class="badge badge--yellow">⚙ Beta</span></div>
-          <p class="feature-body">A visual scripting canvas built directly into CanLover. Drop event nodes that fire on incoming CAN frames, signal conditions, or timers — then wire logic, data, and action nodes to build automated CAN behaviours without writing a line of code. Send frames, start periodic tasks, set variables, and log values, all driven by live bus traffic.</p>
-          <div class="feature-pills">
-            <span class="pill">Event-driven</span>
-            <span class="pill">CAN frame triggers</span>
-            <span class="pill">Signal conditions</span>
-            <span class="pill">Periodic timers</span>
-            <span class="pill">Automated TX</span>
-          </div>
-        </div>
-
-        <!-- Signal Plot — wide card -->
+        <!-- Signal Plot -->
         <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--peach), var(--yellow));">
           <div class="feature-icon" style="background:rgba(250,179,135,0.12);">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fab387" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="2" y1="20" x2="22" y2="20"/>
             </svg>
           </div>
-          <div class="feature-title">Signal Plot <span class="tag tag--license">SignalPlot</span></div>
-          <p class="feature-body">Multi-canvas time-series plotter with a configurable N×M grid. Drag signals from the signal tree onto any canvas. Stacked subplots or shared Y-axis per canvas, adaptive markers that appear when zoomed in, and cursor dots that follow the replay scrubbar position via binary search. Data is never discarded — time regressions appear as NaN gaps so all history stays intact.</p>
+          <div class="feature-title">Signal Plot <span class="tag tag--license">Signal Plot</span></div>
+          <p class="feature-body">Time-series plots in a configurable grid. Drag signals onto any plot, stack them or share one Y axis. The legend shows each value at the mouse or the replay cursor, and derived signals plot like any other.</p>
           <div class="feature-pills">
-            <span class="pill">N×M grid layout</span>
-            <span class="pill">Drag &amp; drop signals</span>
-            <span class="pill">Shared Y-axis</span>
+            <span class="pill">Grid layout</span>
+            <span class="pill">Drag &amp; drop</span>
+            <span class="pill">Legend values</span>
             <span class="pill">Replay cursor</span>
-            <span class="pill">NaN gaps on seek</span>
           </div>
         </div>
 
@@ -1657,7 +1692,7 @@
             </svg>
           </div>
           <div class="feature-title">CAN Transmit<span class="badge badge--green">Free</span></div>
-          <p class="feature-body">Compose and send raw frames manually or via DBC-decoded message definitions. Schedule periodic TX at any interval. Built-in signal waveform generators: Fixed, Ramp Up, Triangle, and Sine — continuously re-encodes and pushes to the TX scheduler.</p>
+          <p class="feature-body">Send raw frames or DBC messages by signal value, once or periodically. Built-in waveforms — ramp, triangle, sine — re-encode the message on every send, and edits reach the bus on the next transmission.</p>
           <div class="feature-pills">
             <span class="pill">Periodic TX</span>
             <span class="pill">Signal waveforms</span>
@@ -1672,8 +1707,8 @@
               <circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/>
             </svg>
           </div>
-          <div class="feature-title">Log-file Replay <span class="badge badge--green">Free</span></div>
-          <p class="feature-body">Open recorded log files and replay them at 0.1× to 16× speed. Pause, resume, loop. Drag the scrubbar to any position — Signal Plot cursors update in real time. On seek, Raw Trace rebuilds from scratch while Signal Plot retains history with visual NaN gaps.</p>
+          <div class="feature-title">Log-file Replay<span class="badge badge--green">Free</span></div>
+          <p class="feature-body">Replay ASC, TRC and BLF recordings at 0.1× to 16× speed through every window, as if the bus were live. Pause, loop, and drag the scrubbar to any moment — plots and tables follow.</p>
           <div class="feature-pills">
             <span class="pill">0.1× – 16× speed</span>
             <span class="pill">Scrubbar</span>
@@ -1682,67 +1717,19 @@
           </div>
         </div>
 
-        <!-- J1939 -->
-        <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--yellow), var(--peach));">
-          <div class="feature-icon" style="background:rgba(249,226,175,0.12);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f9e2af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+        <!-- Log Converter -->
+        <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--sky), var(--sapphire));">
+          <div class="feature-icon" style="background:rgba(137,220,235,0.12);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#89dceb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>
             </svg>
           </div>
-          <div class="feature-title">J1939 Network <span class="tag tag--license">J1939 Decoder</span><span class="badge badge--yellow">⚙ Beta</span></div>
-          <p class="feature-body">Automatically discovers J1939 nodes on the bus and displays their address, manufacturer name, function, and last-seen time. The indispensable view for truck, bus, and heavy equipment CAN networks.</p>
+          <div class="feature-title">Log Converter<span class="badge badge--green">Free</span></div>
+          <p class="feature-body">Convert recordings between ASC, TRC and BLF, or decode them with your databases and export the signals to CSV, MATLAB <code>.mat</code> or ASAM MDF4 for Excel, MATLAB, asammdf or CANape. Join several files, filter channels and cut a time range.</p>
           <div class="feature-pills">
-            <span class="pill">Node discovery</span>
-            <span class="pill">Manufacturer DB</span>
-            <span class="pill">Live timestamps</span>
-          </div>
-        </div>
-
-        <!-- DTC Panel -->
-        <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--red), var(--peach));">
-          <div class="feature-icon" style="background:rgba(243,139,168,0.12);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f38ba8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
-            </svg>
-          </div>
-          <div class="feature-title">DTC Panel <span class="tag tag--license">J1939 Decoder</span><span class="badge badge--yellow">⚙ Beta</span></div>
-          <p class="feature-body">J1939 Diagnostic Trouble Code reader. Shows PGN name, source address, SPN, FMI, occurrence count, human-readable descriptions, and timestamp for each active fault code.</p>
-          <div class="feature-pills">
-            <span class="pill">SPN / FMI</span>
-            <span class="pill">Occurrence count</span>
-            <span class="pill">J1939 DM1</span>
-          </div>
-        </div>
-
-        <!-- Freeze Frame -->
-        <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--lavender), var(--mauve));">
-          <div class="feature-icon" style="background:rgba(180,190,254,0.12);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b4befe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
-            </svg>
-          </div>
-          <div class="feature-title">Freeze Frame <span class="tag tag--license">J1939 Decoder</span><span class="badge badge--yellow">⚙ Beta</span></div>
-          <p class="feature-body">Captures J1939 freeze-frame snapshots at the exact moment a DTC fires. Displays the trigger SPN/FMI alongside all signal values recorded at the instant of the fault — invaluable for root-cause analysis.</p>
-          <div class="feature-pills">
-            <span class="pill">DTC-triggered</span>
-            <span class="pill">Signal snapshot</span>
-            <span class="pill">SPN / FMI context</span>
-          </div>
-        </div>
-
-        <!-- Database Browser -->
-        <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--teal), var(--sapphire));">
-          <div class="feature-icon" style="background:rgba(148,226,213,0.12);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#94e2d5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
-            </svg>
-          </div>
-          <div class="feature-title">Database Browser<span class="tag tag--license">DbcDecoder</span></div>
-          <p class="feature-body">Browse all loaded DBC and SYM files through a hierarchical message and signal tree. Inspect attributes, value tables, and signal scaling without leaving the application.</p>
-          <div class="feature-pills">
-            <span class="pill">DBC browser</span>
-            <span class="pill">SYM browser</span>
-            <span class="pill">Signal tree</span>
+            <span class="pill">ASC · TRC · BLF</span>
+            <span class="pill">CSV · MAT · MF4</span>
+            <span class="pill">Batch &amp; join</span>
           </div>
         </div>
 
@@ -1754,12 +1741,129 @@
             </svg>
           </div>
           <div class="feature-title">Bus Statistics<span class="badge badge--green">Free</span></div>
-          <p class="feature-body">Per-channel live counters for bus load (current, average, peak), RX/TX frame and byte totals, and a full error-frame breakdown by kind — bit, form, stuff, CRC, ACK, bus-off, and more. Error counts shift from green to red as the risk of bus-off increases.</p>
+          <p class="feature-body">Per-channel live bus load (current, average, peak), RX / TX frame and byte counts, and an error-frame breakdown — bit, form, stuff, CRC, ACK, bus-off. Error counts shift from green to red as bus-off gets closer.</p>
           <div class="feature-pills">
             <span class="pill">Bus load %</span>
             <span class="pill">TEC / REC</span>
             <span class="pill">Error breakdown</span>
-            <span class="pill">Reset counters</span>
+          </div>
+        </div>
+
+        <!-- Database Browser -->
+        <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--teal), var(--sapphire));">
+          <div class="feature-icon" style="background:rgba(148,226,213,0.12);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#94e2d5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+            </svg>
+          </div>
+          <div class="feature-title">Database Browser<span class="badge badge--green">Free</span> <span class="tag tag--license">Database Browser</span></div>
+          <p class="feature-body">Browse any DBC or SYM file — messages, signals, scaling and value tables — with a visual bit layout. With the Database Browser license, edit them or create new ones.</p>
+          <div class="feature-pills">
+            <span class="pill">Bit layout</span>
+            <span class="pill">DBC · SYM</span>
+            <span class="pill">Editor</span>
+          </div>
+        </div>
+
+        <!-- Node Logic -->
+        <div class="feature-card feature-card--wide" style="--card-accent: linear-gradient(90deg, var(--mauve), var(--lavender));">
+          <div class="feature-icon" style="background:rgba(203,166,247,0.12);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#cba6f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/>
+              <line x1="7" y1="6" x2="17" y2="6"/><line x1="5" y1="8" x2="11" y2="16"/><line x1="19" y1="8" x2="13" y2="16"/>
+            </svg>
+          </div>
+          <div class="feature-title">Node Logic <span class="tag tag--license">Node Logic</span></div>
+          <p class="feature-body">A visual scripting canvas built into CanLover. Drop event nodes that fire on incoming frames, signal changes or timers, then wire logic, data and action nodes to automate the bus without writing code — send frames and DBC messages, run periodic tasks, add delays, set variables and log values.</p>
+          <div class="feature-pills">
+            <span class="pill">Event-driven</span>
+            <span class="pill">Signal conditions</span>
+            <span class="pill">Precise timers</span>
+            <span class="pill">Automated TX</span>
+            <span class="pill">J1939 multi-frame</span>
+          </div>
+        </div>
+
+        <!-- J1939 -->
+        <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--yellow), var(--peach));">
+          <div class="feature-icon" style="background:rgba(249,226,175,0.12);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f9e2af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+            </svg>
+          </div>
+          <div class="feature-title">J1939 Diagnostics <span class="tag tag--license">J1939 Decoder</span> <span class="tag tag--license">DTC Panel</span></div>
+          <p class="feature-body">Every ECU from its address claim, with NAME, activity and address conflicts. Active, previously active, pending and permanent DTCs with lamp status, BAM and RTS/CTS reassembly, and one-click DM11, DM3 or single-DTC DM22 clearing with the ECU&#8217;s answer.</p>
+          <div class="feature-pills">
+            <span class="pill">DM1 · DM2 · DM6</span>
+            <span class="pill">DM27 · DM28</span>
+            <span class="pill">DM11 · DM22</span>
+            <span class="pill">Lamp status</span>
+          </div>
+        </div>
+
+        <!-- Diagnostics (UDS) -->
+        <div class="feature-card feature-card--wide" style="--card-accent: linear-gradient(90deg, var(--pink), var(--mauve));">
+          <div class="feature-icon" style="background:rgba(203,166,247,0.12);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#cba6f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+          </div>
+          <div class="feature-title">Diagnostics (UDS) <span class="tag tag--license">Diagnostics</span></div>
+          <p class="feature-body">A UDS tester over ISO-TP. Build sequences — session, security unlock, authentication, read / write DIDs, read and clear DTCs, routines — run them step by step, and save them. Flash an ECU from <code>.hex</code>, <code>.s19</code> or <code>.bin</code> with ready-made templates; 11- or 29-bit, CAN or CAN FD.</p>
+          <div class="feature-pills">
+            <span class="pill">ISO 14229 / 15765</span>
+            <span class="pill">Security access</span>
+            <span class="pill">ECU flashing</span>
+            <span class="pill">Sequences</span>
+          </div>
+        </div>
+
+        <!-- DTC Database -->
+        <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--red), var(--peach));">
+          <div class="feature-icon" style="background:rgba(243,139,168,0.12);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f38ba8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="16" y2="7"/><line x1="9" y1="11" x2="14" y2="11"/>
+            </svg>
+          </div>
+          <div class="feature-title">DTC Database <span class="tag tag--license">DTC Panel</span></div>
+          <p class="feature-body">Your own texts for J1939 and UDS trouble codes, shown wherever a code appears. Read and write ODX (<code>.odx</code>, <code>.odx-d</code>, <code>.pdx</code>), add a text with a right-click on any DTC, and import an ECU&#8217;s supported SPNs with DM24.</p>
+          <div class="feature-pills">
+            <span class="pill">ODX</span>
+            <span class="pill">J1939 · UDS</span>
+            <span class="pill">DM24 import</span>
+          </div>
+        </div>
+
+        <!-- Freeze Frame -->
+        <div class="feature-card" style="--card-accent: linear-gradient(90deg, var(--lavender), var(--mauve));">
+          <div class="feature-icon" style="background:rgba(180,190,254,0.12);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b4befe" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
+            </svg>
+          </div>
+          <div class="feature-title">Freeze Frame <span class="tag tag--license">Freeze Frame</span></div>
+          <p class="feature-body">Captures every signal before and after a fault appears — like a scope trigger — even for ECUs that never send a DM25. Works live or by scanning a recording, and saves curated snapshots as shareable <code>.cff</code> files.</p>
+          <div class="feature-pills">
+            <span class="pill">Pre / post trigger</span>
+            <span class="pill">Live or from logs</span>
+            <span class="pill">.cff snapshots</span>
+          </div>
+        </div>
+
+        <!-- Secure CAN -->
+        <div class="feature-card feature-card--wide" style="--card-accent: linear-gradient(90deg, var(--green), var(--teal));">
+          <div class="feature-icon" style="background:rgba(166,227,161,0.12);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a6e3a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/>
+            </svg>
+          </div>
+          <div class="feature-title">Secure CAN <span class="tag tag--license">Secure CAN</span></div>
+          <p class="feature-body">AUTOSAR E2E (profiles P01, P02, P04, P05, P11, P22) and SecOC (CMAC-AES-128, HMAC-SHA-256). Load your OEM&#8217;s ARXML, keep keys in an encrypted store, send protected frames — with fault injection — and see OK / FAIL for every received frame in the Raw Trace.</p>
+          <div class="feature-pills">
+            <span class="pill">E2E</span>
+            <span class="pill">SecOC</span>
+            <span class="pill">ARXML</span>
+            <span class="pill">Fault injection</span>
           </div>
         </div>
 
@@ -1881,7 +1985,7 @@
         <div class="platform-card">
           <span class="platform-icon">🪟</span>
           <div class="platform-name">Windows</div>
-          <p class="platform-detail">Runtime-selectable backend: PEAK PCANBasic, Vector XL Driver, Kvaser CANlib, plus IXXAT VCI and ZLG ZLGCAN (beta). All coexist in one binary — no recompile needed to switch adapters.</p>
+          <p class="platform-detail">Runtime-selectable backend: PEAK PCANBasic, Vector XL Driver, Kvaser CANlib, IXXAT VCI and ZLG ZLGCAN. All coexist in one binary — no recompile needed to switch adapters.</p>
           <div class="platform-status">
             <span class="badge badge--green">✓ Available</span>
             <span class="badge" style="margin-left:0.5rem;">Installer</span>
@@ -1912,64 +2016,85 @@
         <div>
           <div class="section-label">Licensing model</div>
           <h2 class="section-title" style="font-size:2rem;">Pay only for<br>what you use</h2>
-          <p class="section-sub" style="margin-bottom:1.5rem;">Hardware-fingerprint-based license keys. Each feature module is licensed independently — start with the free Raw Trace and add capabilities as your project grows.</p>
+          <p class="section-sub" style="margin-bottom:1.5rem;">Hardware-fingerprint-based licenses. Each feature module is licensed independently — start with the free core and add only the modules your project needs.</p>
 
           <div class="license-features">
             <div class="license-feature-item">
               <div>
-                <div class="license-feature-name">Raw Trace</div>
-                <div class="license-feature-desc">Always available, no license required</div>
+                <div class="license-feature-name">Free core</div>
+                <div class="license-feature-desc">Bus Configuration, Raw Trace with UDS decoding, Bus Statistics, CAN Transmit, log replay and recording, Log Converter, database browsing</div>
               </div>
               <span class="badge badge--green">Free</span>
             </div>
             <div class="license-feature-item">
               <div>
-                <div class="license-feature-name">Bus Statistics</div>
-                <div class="license-feature-desc">Always available, no license required</div>
+                <div class="license-feature-name">DBC Decoder</div>
+                <div class="license-feature-desc">Signal Table — live decoded signal values</div>
               </div>
-              <span class="badge badge--green">Free</span>
+              <span class="tag tag--license">DBC Decoder</span>
             </div>
             <div class="license-feature-item">
               <div>
-                <div class="license-feature-name">CAN Transmit</div>
-                <div class="license-feature-desc">Periodic TX + waveform generators</div>
+                <div class="license-feature-name">Derived Signals</div>
+                <div class="license-feature-desc">Calculated signals in the Signal Table and Plot</div>
               </div>
-              <span class="badge badge--green">Free</span>
-            </div>
-            <div class="license-feature-item">
-              <div>
-                <div class="license-feature-name">Log-file Replay</div>
-                <div class="license-feature-desc">ASC / TRC / BLF replay with scrubbar</div>
-              </div>
-              <span class="badge badge--green">Free</span>
-            </div>
-            <div class="license-feature-item">
-              <div>
-                <div class="license-feature-name">Read/Write/Monitor DBC/SYM</div>
-                <div class="license-feature-desc">Signal Table + Database Browser</div>
-              </div>
-              <span class="tag tag--license">DbcDecoder</span>
+              <span class="tag tag--license">Derived Signals</span>
             </div>
             <div class="license-feature-item">
               <div>
                 <div class="license-feature-name">Signal Plot</div>
-                <div class="license-feature-desc">Multi-canvas time-series plotting</div>
+                <div class="license-feature-desc">Time-series plots with replay cursor</div>
               </div>
-              <span class="tag tag--license">SignalPlot</span>
+              <span class="tag tag--license">Signal Plot</span>
+            </div>
+            <div class="license-feature-item">
+              <div>
+                <div class="license-feature-name">Database Browser</div>
+                <div class="license-feature-desc">Edit and create DBC / SYM databases</div>
+              </div>
+              <span class="tag tag--license">Database Browser</span>
             </div>
             <div class="license-feature-item">
               <div>
                 <div class="license-feature-name">Node Logic</div>
-                <div class="license-feature-desc">Visual scripting canvas — automate CAN without code</div>
+                <div class="license-feature-desc">Visual scripting — automate the bus without code</div>
               </div>
-              <span class="tag tag--license">NodeLogic</span>
+              <span class="tag tag--license">Node Logic</span>
             </div>
             <div class="license-feature-item">
               <div>
                 <div class="license-feature-name">J1939 Decoder</div>
-                <div class="license-feature-desc">Network view + DTC Panel + Freeze Frame</div>
+                <div class="license-feature-desc">J1939 window — ECU inventory from address claims</div>
               </div>
-              <span class="tag tag--license">J1939Decoder</span>
+              <span class="tag tag--license">J1939 Decoder</span>
+            </div>
+            <div class="license-feature-item">
+              <div>
+                <div class="license-feature-name">DTC Panel</div>
+                <div class="license-feature-desc">J1939 DTC lists, DM11 / DM3 / DM22 clearing, DTC Database (ODX)</div>
+              </div>
+              <span class="tag tag--license">DTC Panel</span>
+            </div>
+            <div class="license-feature-item">
+              <div>
+                <div class="license-feature-name">Freeze Frame</div>
+                <div class="license-feature-desc">Fault-triggered signal capture and .cff snapshots</div>
+              </div>
+              <span class="tag tag--license">Freeze Frame</span>
+            </div>
+            <div class="license-feature-item">
+              <div>
+                <div class="license-feature-name">Diagnostics</div>
+                <div class="license-feature-desc">UDS tester — DIDs, DTCs, security access, ECU flashing</div>
+              </div>
+              <span class="tag tag--license">Diagnostics</span>
+            </div>
+            <div class="license-feature-item">
+              <div>
+                <div class="license-feature-name">Secure CAN</div>
+                <div class="license-feature-desc">AUTOSAR E2E and SecOC — send and check</div>
+              </div>
+              <span class="tag tag--license">Secure CAN</span>
             </div>
           </div>
         </div>
@@ -1979,7 +2104,7 @@
           <div style="margin-bottom:2rem;">
             <div class="section-label">How it works</div>
             <h3 style="font-size:1.3rem;font-weight:700;color:var(--text);margin-bottom:0.5rem;">Get up and running in minutes</h3>
-            <p style="font-size:0.875rem;color:var(--subtext0);line-height:1.65;">No dongle, no internet connection required. Your license key is tied to your machine hardware — copy it to any machine you own with the same fingerprint.</p>
+            <p style="font-size:0.875rem;color:var(--subtext0);line-height:1.65;">No dongle, no internet connection required. Your license is tied to your machine&#8217;s hardware fingerprint and works offline.</p>
           </div>
 
           <div class="license-flow">
@@ -1987,7 +2112,7 @@
               <div class="license-step-num">1</div>
               <div class="license-step-content">
                 <div class="license-step-title">Download &amp; launch</div>
-                <p class="license-step-body">Run the AppImage (Linux) or installer (Windows). The app works immediately in basic mode with Raw Trace — no license needed to get started.</p>
+                <p class="license-step-body">Run the AppImage (Linux) or installer (Windows). The free core works immediately — trace, transmit, replay, record and convert logs with no license.</p>
               </div>
             </div>
             <div class="license-step-connector"></div>
@@ -2002,8 +2127,8 @@
             <div class="license-step">
               <div class="license-step-num">3</div>
               <div class="license-step-content">
-                <div class="license-step-title">Receive your license key</div>
-                <p class="license-step-body">We generate a signed key that unlocks exactly the features you purchased. Paste it into the License field — features activate immediately, no restart required.</p>
+                <div class="license-step-title">Receive your license file</div>
+                <p class="license-step-body">We send a signed license file that unlocks exactly the features you purchased. Open it with File → Load License… — features activate immediately, no restart required.</p>
               </div>
             </div>
             <div class="license-step-connector"></div>
@@ -2017,7 +2142,7 @@
           </div>
 
           <div style="margin-top:2rem;">
-            <a href="#" data-license-modal class="btn btn-primary">Get a License Key</a>
+            <a href="#" data-license-modal class="btn btn-primary">Request a License</a>
           </div>
         </div>
 
@@ -2053,7 +2178,7 @@
               <td class="col-canlover"><span class="cmp-yes">✓</span> Native kernel</td>
               <td><span class="cmp-no">✕</span> Windows only</td>
               <td><span class="cmp-no">✕</span> Windows only</td>
-              <td><span class="cmp-no">✕</span> Windows only</td>
+              <td><span class="cmp-part">Partial</span> Kvaser drivers, no SocketCAN</td>
             </tr>
             <tr>
               <td class="row-label">Windows</td>
@@ -2064,31 +2189,52 @@
             </tr>
             <tr>
               <td class="row-label">DBC/SYM decoding</td>
-              <td class="col-canlover"><span class="cmp-yes">✓</span></td>
+              <td class="col-canlover"><span class="cmp-yes">✓</span> + derived signals</td>
               <td><span class="cmp-yes">✓</span>DBC Only</td>
               <td><span class="cmp-yes">✓</span>SYM and DBC via plugin</td>
-              <td><span class="cmp-no">✕</span></td>
+              <td><span class="cmp-yes">✓</span> DBC</td>
             </tr>
             <tr>
               <td class="row-label">Signal plot (time-series)</td>
               <td class="col-canlover"><span class="cmp-yes">✓</span> Multi-canvas</td>
               <td><span class="cmp-yes">✓</span></td>
               <td><span class="cmp-yes">✓</span> via plugin</td>
-              <td><span class="cmp-no">✕</span></td>
+              <td><span class="cmp-yes">✓</span> via extension</td>
             </tr>
             <tr>
               <td class="row-label">Log replay (ASC/TRC/BLF)</td>
               <td class="col-canlover"><span class="cmp-yes">✓</span> Scrubbar + speed ctrl</td>
               <td><span class="cmp-yes">✓</span>ASC and BLF only</td>
               <td><span class="cmp-yes">✓</span>TRC only</td>
-              <td><span class="cmp-no">✕</span></td>
+              <td><span class="cmp-yes">✓</span></td>
             </tr>
             <tr>
               <td class="row-label">J1939 + DTC + Freeze Frame</td>
-              <td class="col-canlover"><span class="cmp-yes">✓</span></td>
+              <td class="col-canlover"><span class="cmp-yes">✓</span> DM1–DM28, ODX texts</td>
               <td><span class="cmp-yes">✓</span></td>
               <td><span class="cmp-part">Partial</span> plugin</td>
+              <td><span class="cmp-part">Partial</span> J1939 interpreter</td>
+            </tr>
+            <tr>
+              <td class="row-label">UDS diagnostics + ECU flashing</td>
+              <td class="col-canlover"><span class="cmp-yes">✓</span> Built in</td>
+              <td><span class="cmp-yes">✓</span> ODX / CDD based</td>
+              <td><span class="cmp-part">Partial</span> separate PCAN-UDS API</td>
+              <td><span class="cmp-part">Partial</span> ISO-TP decoding</td>
+            </tr>
+            <tr>
+              <td class="row-label">AUTOSAR E2E + SecOC</td>
+              <td class="col-canlover"><span class="cmp-yes">✓</span> Send + check</td>
+              <td><span class="cmp-part">Partial</span> option, analysis</td>
               <td><span class="cmp-no">✕</span></td>
+              <td><span class="cmp-no">✕</span></td>
+            </tr>
+            <tr>
+              <td class="row-label">Export to MDF4 / MATLAB / CSV</td>
+              <td class="col-canlover"><span class="cmp-yes">✓</span> Log Converter</td>
+              <td><span class="cmp-yes">✓</span></td>
+              <td><span class="cmp-part">Partial</span> separate PEAK-Converter</td>
+              <td><span class="cmp-yes">✓</span> MF4 · CSV logging</td>
             </tr>
             <tr>
               <td class="row-label">Per-feature licensing</td>
@@ -2102,7 +2248,7 @@
               <td class="col-canlover">AppImage(Linux) · Installer(Windows)</td>
               <td>Installer (Windows)</td>
               <td>Installer (Windows)</td>
-              <td>Installer (Windows)</td>
+              <td>Installer (Windows) · .deb (Linux)</td>
             </tr>
             <tr>
               <td class="row-label">GPU-accelerated UI</td>
@@ -2128,6 +2274,44 @@
        CTA
   ════════════════════════════════════════════ -->
   <!-- ════════════════════════════════════════════
+       TUTORIALS — rendered from tutorials.json (the list the app shows too)
+  ════════════════════════════════════════════ -->
+  <section class="tutorials" id="tutorials">
+    <div class="container">
+      <div class="tutorials-header">
+        <div class="section-label" style="justify-content:center;display:flex;">Learn</div>
+        <h2 class="section-title">Video tutorials</h2>
+        <p class="section-sub" style="margin:0 auto;">A short video for every window — from your first connection to UDS flashing and Secure CAN. The same list is under Help in the app.</p>
+      </div>
+      <div class="tutorials-grid" id="tutorials-grid">
+        <div class="releases-loading">Loading tutorials…</div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (async function () {
+      const grid = document.getElementById('tutorials-grid');
+      const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      try {
+        const res  = await fetch('tutorials.json', { cache: 'no-cache' });
+        const list = (await res.json()).videos || [];
+        grid.innerHTML = list.map(v => {
+          const m  = /(?:youtu\.be\/|v=)([\w-]{11})/.exec(v.url || '');
+          const id = m ? m[1] : '';
+          return '<a class="tutorial-card" href="' + esc(v.url) + '" target="_blank" rel="noopener">' +
+                   '<div class="tutorial-thumb">' + (id ? '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg">' : '') + '</div>' +
+                   '<div class="tutorial-info"><div class="tutorial-title">' + esc(v.title) + '</div>' +
+                   (v.since ? '<span class="badge" style="align-self:flex-start;">since ' + esc(v.since) + '</span>' : '') +
+                   '</div></a>';
+        }).join('');
+      } catch (e) {
+        grid.innerHTML = '<div class="releases-loading">Tutorials could not be loaded. Find them under Help in the app.</div>';
+      }
+    })();
+  </script>
+
+  <!-- ════════════════════════════════════════════
        RELEASES
   ════════════════════════════════════════════ -->
   <section class="releases" id="releases">
@@ -2135,7 +2319,7 @@
       <div class="releases-header">
         <div class="section-label" style="justify-content:center;display:flex;">Changelog</div>
         <h2 class="section-title">Releases</h2>
-        <p class="section-sub" style="margin:0 auto;">Every release is published on GitHub (private). All Releases go through a thorough test process, more than 440 tests. Beta release can be accessed in the button bellow</p>
+        <p class="section-sub" style="margin:0 auto;">Every release is published on GitHub (private) and goes through a thorough test process: more than 650 automated tests, including UI tests that drive the real app. Beta releases are available through the button below.</p>
       </div>
       <div id="beta-notice" style="display:none;max-width:860px;margin:0 auto 1.25rem;padding:0.875rem 1.25rem;background:rgba(250,179,135,0.08);border:1px solid rgba(250,179,135,0.25);border-radius:var(--radius-lg);align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
         <div style="display:flex;align-items:center;gap:0.625rem;">
@@ -2215,7 +2399,7 @@
             </div>
             CanLover
           </a>
-          <p>Professional CAN bus analysis tool for automotive engineers, EV developers, and embedded systems engineers. Linux-native, cross-platform, modern UI.</p>
+          <p>CAN bus analysis, diagnostics and security for automotive engineers, EV developers, and embedded systems engineers. Linux-native, cross-platform, modern UI.</p>
           <div style="margin-top:1rem;display:flex;gap:0.5rem;flex-wrap:wrap;">
             <span class="badge">C++20</span>
             <span class="badge">Dear ImGui</span>
@@ -2233,6 +2417,10 @@
             <li><a href="#features">CAN Transmit</a></li>
             <li><a href="#features">Log Replay</a></li>
             <li><a href="#features">J1939 / DTC</a></li>
+            <li><a href="#features">Diagnostics (UDS)</a></li>
+            <li><a href="#features">Secure CAN</a></li>
+            <li><a href="#features">Log Converter</a></li>
+            <li><a href="#tutorials">Tutorials</a></li>
           </ul>
         </div>
 
@@ -2492,9 +2680,15 @@
           <label class="lf-label">Features you're interested in</label>
           <div class="lf-features">
             <label class="lf-check"><input type="checkbox" name="features" value="DBC Decoder"> DBC Decoder</label>
+            <label class="lf-check"><input type="checkbox" name="features" value="Derived Signals"> Derived Signals</label>
             <label class="lf-check"><input type="checkbox" name="features" value="Signal Plot"> Signal Plot</label>
-            <label class="lf-check"><input type="checkbox" name="features" value="J1939 Decoder"> J1939 Decoder</label>
+            <label class="lf-check"><input type="checkbox" name="features" value="Database Browser"> Database Browser</label>
             <label class="lf-check"><input type="checkbox" name="features" value="Node Logic"> Node Logic</label>
+            <label class="lf-check"><input type="checkbox" name="features" value="J1939 Decoder"> J1939 Decoder</label>
+            <label class="lf-check"><input type="checkbox" name="features" value="DTC Panel"> DTC Panel</label>
+            <label class="lf-check"><input type="checkbox" name="features" value="Freeze Frame"> Freeze Frame</label>
+            <label class="lf-check"><input type="checkbox" name="features" value="Diagnostics (UDS)"> Diagnostics (UDS)</label>
+            <label class="lf-check"><input type="checkbox" name="features" value="Secure CAN"> Secure CAN</label>
           </div>
         </div>
 
