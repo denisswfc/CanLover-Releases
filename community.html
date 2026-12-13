@@ -129,6 +129,15 @@
     }
     .embed-fallback code { background: var(--surface0); border-radius: 4px; padding: 0.1em 0.4em; font-family: var(--mono); font-size: 0.85em; color: var(--peach); }
 
+    .community-info { color: var(--subtext1); font-size: 0.95rem; line-height: 1.7; }
+    .community-info h2 { color: var(--text); font-size: 1.35rem; font-weight: 700; margin: 2.5rem 0 0.75rem; }
+    .community-info h2:first-child { margin-top: 0; }
+    .community-info p { margin: 0.5rem 0; }
+    .community-info ul { padding-left: 1.25rem; margin: 0.4rem 0 0.75rem; }
+    .community-info li { margin-bottom: 0.3rem; }
+    .community-info strong { color: var(--text); }
+    .community-info a { color: var(--blue); }
+
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: var(--mantle); }
     ::-webkit-scrollbar-thumb { background: var(--surface1); border-radius: 4px; }
@@ -193,13 +202,47 @@
               data-page-title="CanLover Community"
               data-theme="dark">
               <div class="embed-fallback">
-                Discussion loads here once Cusdis is configured
-                (set <code>data-app-id</code>).
+                Loading the discussion… If it does not appear, check that
+                JavaScript is enabled in your browser.
               </div>
             </div>
           </div>
         </section>
 
+
+        <!-- ── Static, crawlable text (the polls and discussion load by script) ── -->
+        <section class="community-info" aria-labelledby="about-community">
+          <h2 id="about-community">About the CanLover community</h2>
+          <p>CanLover is a CAN bus analyzer and diagnostics tool for Windows and Linux, used by engineers who work with CAN, CAN FD, J1939 and UDS on the bench, in the vehicle and in test rigs. This page is where those users decide together what the tool should do next. The core application is free; extra capabilities such as DBC decoding, signal plots, J1939 and UDS diagnostics, ECU flashing and AUTOSAR E2E / SecOC are optional modules.</p>
+
+          <h2>How the polls work</h2>
+          <p>Each poll lists candidate features and improvements. The results feed directly into the roadmap: the options with the most votes are the ones that get built first, and the outcome shows up in the <a href="releases.html">release notes</a>. Voting takes a minute and needs no account. New polls are added as each release series is planned, so it is worth coming back.</p>
+
+          <h2>What to post in the discussion</h2>
+          <ul>
+            <li><strong>Questions</strong> — how to set up an adapter, load a DBC or SYM file, read DTCs, or flash an ECU.</li>
+            <li><strong>Feature ideas</strong> — a workflow CanLover does not cover yet, or a protocol or adapter you need.</li>
+            <li><strong>Bug reports</strong> — something that does not behave as the user manual describes.</li>
+            <li><strong>Feedback</strong> — what works well for you and what gets in the way.</li>
+          </ul>
+
+          <h2>Writing a useful bug report</h2>
+          <p>A short, precise report is much easier to act on. Please include:</p>
+          <ul>
+            <li>the CanLover version, as shown in <strong>About CanLover</strong>;</li>
+            <li>your operating system (Windows or Linux, and which version);</li>
+            <li>the CAN adapter you use (PEAK, Vector, Kvaser, IXXAT, ZLG or SocketCAN) and the bit rate;</li>
+            <li>the steps that lead to the problem, what you expected and what happened instead.</li>
+          </ul>
+          <p>Please do not post license keys, VINs or other confidential data from your vehicles or customers.</p>
+
+          <h2>Before you post</h2>
+          <ul>
+            <li>The <a href="documentation.html">user manual</a> explains every window and setting.</li>
+            <li>The <a href="/#tutorials">tutorial videos</a> are short narrated tours of each window.</li>
+            <li>The <a href="releases.html">releases page</a> lists what changed in each version and any known issues.</li>
+          </ul>
+        </section>
       </div>
     </div>
   </div>
